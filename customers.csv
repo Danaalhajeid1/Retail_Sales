@@ -1,0 +1,1482 @@
+CustomerID,customer_name,country,signup_date,order_count,total_items,total_spend,loyalty_tier,discount_rate
+12347,Oliver Thomas,Iceland,2011-10-31,2,42,63.9,Silver,0.05
+12349,Oliver Walker,Italy,2011-11-21,1,3,12.75,Bronze,0.0
+12350,Sophia Smith,Norway,2011-02-02,1,36,45.6,Bronze,0.0
+12357,Sophia Thomas,Switzerland,2011-11-06,1,102,171.0,Bronze,0.0
+12359,Sophia Walker,Cyprus,2011-06-03,1,14,32.1,Bronze,0.0
+12360,Lucas Smith,Austria,2011-10-18,1,12,5.04,Bronze,0.0
+12362,Lucas Brown,Belgium,2011-10-11,1,10,16.5,Bronze,0.0
+12364,Lucas Wilson,Belgium,2011-12-02,2,24,20.4,Silver,0.05
+12371,Mia Johnson,Switzerland,2011-10-11,1,10,12.5,Bronze,0.0
+12378,Mia Roberts,Switzerland,2011-08-02,1,9,37.35,Bronze,0.0
+12380,Ethan Smith,Belgium,2011-06-07,1,10,20.8,Bronze,0.0
+12381,Ethan Johnson,Norway,2011-08-12,1,14,34.9,Bronze,0.0
+12383,Ethan Taylor,Belgium,2010-12-22,1,24,10.08,Bronze,0.0
+12388,Ethan Roberts,Australia,2011-07-14,1,6,17.7,Bronze,0.0
+12391,Amelia Johnson,Cyprus,2011-11-18,1,1,0.83,Bronze,0.0
+12393,Amelia Taylor,Australia,2011-01-11,2,26,50.7,Silver,0.05
+12394,Amelia Wilson,Belgium,2011-05-06,1,12,19.8,Bronze,0.0
+12395,Amelia Davies,Belgium,2011-11-20,2,8,47.7,Silver,0.05
+12409,Liam Walker,Switzerland,2011-06-10,2,154,454.9,Silver,0.05
+12415,Emma Davies,Australia,2011-03-03,5,1297,1408.53,Gold,0.1
+12418,Emma Roberts,Switzerland,2011-08-19,1,25,10.5,Bronze,0.0
+12423,Noah Taylor,Belgium,2011-04-07,1,39,16.38,Bronze,0.0
+12424,Noah Wilson,Australia,2011-06-30,2,156,162.6,Silver,0.05
+12426,Noah Evans,Germany,2011-05-29,1,12,19.8,Bronze,0.0
+12427,Noah Thomas,Germany,2010-12-03,1,12,19.8,Bronze,0.0
+12428,Noah Roberts,Finland,2011-03-01,3,42,36.96,Silver,0.05
+12430,Olivia Smith,Norway,2011-10-27,1,12,9.96,Bronze,0.0
+12431,Olivia Johnson,Australia,2011-10-06,2,12,60.18,Silver,0.05
+12432,Olivia Brown,Norway,2011-06-20,1,14,134.68,Bronze,0.0
+12433,Olivia Taylor,Norway,2011-11-30,1,70,110.82,Bronze,0.0
+12434,Olivia Wilson,Australia,2011-09-16,1,8,10.0,Bronze,0.0
+12435,Olivia Davies,Denmark,2011-09-21,1,96,177.6,Bronze,0.0
+12437,Olivia Thomas,France,2011-03-16,1,12,10.2,Bronze,0.0
+12438,Olivia Roberts,Norway,2011-11-25,1,40,40.08,Bronze,0.0
+12444,Oliver Wilson,Norway,2011-06-21,3,10,77.1,Silver,0.05
+12446,Oliver Evans,RSA,2011-10-13,1,5,10.5,Bronze,0.0
+12449,Oliver Walker,Belgium,2011-11-17,1,6,17.7,Bronze,0.0
+12451,Sophia Johnson,Switzerland,2011-11-18,2,72,54.0,Silver,0.05
+12454,Sophia Wilson,Spain,2011-10-14,1,48,199.2,Bronze,0.0
+12455,Sophia Davies,Cyprus,2011-02-16,2,52,76.6,Silver,0.05
+12456,Sophia Evans,Switzerland,2011-03-30,2,24,27.6,Silver,0.05
+12463,Lucas Taylor,Belgium,2011-04-12,1,2,36.0,Bronze,0.0
+12464,Lucas Wilson,Belgium,2011-05-23,1,2,17.0,Bronze,0.0
+12471,Mia Johnson,Germany,2011-11-24,2,16,106.68,Silver,0.05
+12472,Mia Brown,Germany,2011-10-19,3,45,80.25,Silver,0.05
+12473,Mia Taylor,Germany,2011-10-17,3,56,73.2,Silver,0.05
+12474,Mia Wilson,Germany,2011-11-22,2,10,70.8,Silver,0.05
+12476,Mia Evans,Germany,2011-11-24,2,31,141.6,Silver,0.05
+12477,Mia Thomas,Germany,2011-11-17,2,22,84.5,Silver,0.05
+12481,Ethan Johnson,Germany,2011-01-07,2,15,29.85,Silver,0.05
+12484,Ethan Wilson,Spain,2011-11-04,2,36,45.0,Silver,0.05
+12488,Ethan Roberts,France,2011-10-31,2,52,79.4,Silver,0.05
+12501,Liam Johnson,Germany,2011-01-07,1,12,35.4,Bronze,0.0
+12504,Liam Wilson,Germany,2011-11-09,1,3,54.0,Bronze,0.0
+12514,Emma Wilson,Italy,2011-03-17,1,8,18.0,Bronze,0.0
+12516,Emma Evans,Germany,2011-09-23,1,20,41.6,Bronze,0.0
+12517,Emma Thomas,Germany,2011-11-11,3,29,35.63,Silver,0.05
+12518,Emma Roberts,Germany,2011-08-21,1,8,15.6,Bronze,0.0
+12520,Noah Smith,Germany,2011-03-11,2,7,30.45,Silver,0.05
+12523,Noah Taylor,France,2011-08-24,1,3,14.85,Bronze,0.0
+12530,Olivia Smith,Germany,2011-10-11,2,40,83.2,Silver,0.05
+12535,Olivia Davies,France,2011-09-09,1,12,30.6,Bronze,0.0
+12536,Olivia Evans,France,2011-10-11,1,4,15.0,Bronze,0.0
+12539,Olivia Walker,Spain,2011-11-17,1,24,20.4,Bronze,0.0
+12540,Oliver Smith,Spain,2011-03-24,2,69,119.98,Silver,0.05
+12546,Oliver Evans,Spain,2011-09-23,1,16,34.0,Bronze,0.0
+12548,Oliver Roberts,Spain,2011-06-26,1,12,17.4,Bronze,0.0
+12553,Sophia Taylor,France,2011-01-14,2,16,127.5,Silver,0.05
+12556,Sophia Evans,Spain,2011-07-11,1,1,1.25,Bronze,0.0
+12557,Sophia Thomas,Spain,2011-03-28,1,50,82.5,Bronze,0.0
+12562,Lucas Brown,France,2011-08-05,1,13,62.5,Bronze,0.0
+12564,Lucas Wilson,France,2011-03-23,1,6,35.7,Bronze,0.0
+12567,Lucas Thomas,France,2011-02-04,3,54,74.2,Silver,0.05
+12569,Lucas Walker,Germany,2011-12-04,3,48,57.72,Silver,0.05
+12571,Mia Johnson,France,2011-10-31,1,12,19.8,Bronze,0.0
+12576,Mia Evans,Poland,2011-07-13,1,18,35.1,Bronze,0.0
+12577,Mia Thomas,France,2011-11-04,2,6,14.3,Silver,0.05
+12578,Mia Roberts,Italy,2011-01-13,1,30,42.6,Bronze,0.0
+12583,Ethan Taylor,France,2011-11-21,2,40,33.36,Silver,0.05
+12584,Ethan Wilson,Italy,2011-09-20,1,4,19.8,Bronze,0.0
+12585,Ethan Davies,Germany,2010-12-23,1,28,54.6,Bronze,0.0
+12586,Ethan Evans,Italy,2011-11-22,1,8,18.0,Bronze,0.0
+12589,Ethan Walker,France,2011-11-11,2,22,30.98,Silver,0.05
+12594,Amelia Wilson,Italy,2011-10-24,3,46,93.0,Silver,0.05
+12597,Amelia Thomas,Spain,2011-10-30,1,18,32.34,Bronze,0.0
+12598,Amelia Roberts,France,2011-09-29,1,10,8.5,Bronze,0.0
+12599,Amelia Walker,France,2011-07-11,1,1,18.0,Bronze,0.0
+12601,Liam Johnson,Germany,2011-01-11,1,12,10.2,Bronze,0.0
+12609,Liam Walker,Germany,2011-06-06,1,5,90.0,Bronze,0.0
+12613,Emma Taylor,Germany,2011-03-22,1,12,15.0,Bronze,0.0
+12621,Noah Johnson,Germany,2011-12-08,4,133,253.39,Gold,0.1
+12624,Noah Wilson,France,2011-08-25,1,20,33.0,Bronze,0.0
+12626,Noah Evans,Germany,2011-10-06,3,32,64.38,Silver,0.05
+12627,Noah Thomas,Germany,2011-11-29,2,22,36.3,Silver,0.05
+12633,Olivia Taylor,Germany,2011-10-12,2,18,39.66,Silver,0.05
+12635,Olivia Davies,Germany,2011-07-08,1,12,15.0,Bronze,0.0
+12637,Olivia Thomas,France,2011-10-03,4,17,73.05,Gold,0.1
+12644,Oliver Wilson,Germany,2011-08-02,1,12,7.8,Bronze,0.0
+12646,Oliver Evans,USA,2011-10-21,1,4,13.0,Bronze,0.0
+12647,Oliver Thomas,Germany,2011-04-08,1,12,40.68,Bronze,0.0
+12648,Oliver Roberts,Germany,2011-07-08,1,8,10.0,Bronze,0.0
+12652,Sophia Brown,France,2011-01-12,1,6,17.7,Bronze,0.0
+12654,Sophia Wilson,Germany,2011-02-17,1,6,11.7,Bronze,0.0
+12656,Sophia Evans,France,2011-11-22,2,29,25.5,Silver,0.05
+12662,Lucas Brown,Germany,2011-08-24,1,10,20.8,Bronze,0.0
+12668,Lucas Roberts,Germany,2010-12-19,1,2,15.9,Bronze,0.0
+12673,Mia Taylor,Germany,2011-01-17,2,20,27.3,Silver,0.05
+12674,Mia Wilson,France,2011-06-22,1,12,7.44,Bronze,0.0
+12678,Mia Roberts,France,2011-10-28,1,96,244.8,Bronze,0.0
+12681,Ethan Johnson,France,2011-01-10,5,46,99.76,Gold,0.1
+12682,Ethan Brown,France,2011-01-05,4,34,131.7,Gold,0.1
+12683,Ethan Taylor,France,2011-01-17,4,66,113.42,Gold,0.1
+12688,Ethan Roberts,Israel,2011-08-18,1,38,100.2,Bronze,0.0
+12695,Amelia Davies,France,2011-08-24,1,6,19.5,Bronze,0.0
+12697,Amelia Thomas,Sweden,2011-07-31,1,12,19.8,Bronze,0.0
+12700,Liam Smith,France,2011-12-02,2,14,27.3,Silver,0.05
+12701,Liam Johnson,Germany,2011-04-11,1,2,36.0,Bronze,0.0
+12704,Liam Wilson,Finland,2011-11-04,1,2,29.9,Bronze,0.0
+12705,Liam Davies,Germany,2010-12-17,2,15,29.85,Silver,0.05
+12710,Emma Smith,Germany,2011-09-04,1,12,7.8,Bronze,0.0
+12712,Emma Brown,Germany,2011-06-10,1,28,115.6,Bronze,0.0
+12713,Emma Taylor,Germany,2011-12-09,1,6,12.48,Bronze,0.0
+12720,Noah Smith,Germany,2011-10-18,5,51,139.68,Gold,0.1
+12726,Noah Evans,France,2011-09-14,1,10,16.5,Bronze,0.0
+12727,Noah Thomas,France,2011-01-23,2,18,64.74,Silver,0.05
+12731,Olivia Johnson,France,2011-01-31,4,188,598.2,Gold,0.1
+12743,Oliver Taylor,Unspecified,2011-07-28,1,2,5.85,Bronze,0.0
+12744,Oliver Wilson,Singapore,2011-10-14,2,20,42.0,Silver,0.05
+12747,Oliver Thomas,United Kingdom,2011-03-01,2,22,56.9,Silver,0.05
+12748,Oliver Roberts,United Kingdom,2011-01-16,27,137,194.64,Platinum,0.15
+12749,Oliver Walker,United Kingdom,2011-05-10,1,6,17.7,Bronze,0.0
+12752,Sophia Brown,Norway,2011-09-19,1,2,15.9,Bronze,0.0
+12753,Sophia Taylor,Japan,2011-04-05,1,48,69.6,Bronze,0.0
+12757,Sophia Thomas,Portugal,2011-10-06,1,2,2.5,Bronze,0.0
+12758,Sophia Roberts,Portugal,2011-08-15,1,50,21.0,Bronze,0.0
+12764,Lucas Wilson,Lebanon,2011-01-27,1,4,51.0,Bronze,0.0
+12766,Lucas Evans,Portugal,2011-10-13,2,53,81.06,Silver,0.05
+12775,Mia Davies,Netherlands,2011-02-01,1,8,26.0,Bronze,0.0
+12778,Mia Roberts,Netherlands,2011-03-14,1,2,15.9,Bronze,0.0
+12779,Mia Walker,Poland,2011-04-05,1,24,62.8,Bronze,0.0
+12783,Ethan Taylor,Portugal,2011-10-14,1,6,17.7,Bronze,0.0
+12784,Ethan Wilson,Portugal,2011-11-24,1,3,13.3,Bronze,0.0
+12785,Ethan Davies,Portugal,2010-12-10,1,10,16.5,Bronze,0.0
+12792,Amelia Brown,Portugal,2011-03-28,1,8,10.0,Bronze,0.0
+12811,Emma Johnson,Portugal,2011-02-28,1,10,16.5,Bronze,0.0
+12816,Emma Evans,Poland,2011-09-05,1,12,15.0,Bronze,0.0
+12820,Noah Smith,United Kingdom,2011-01-17,3,48,38.4,Silver,0.05
+12824,Noah Wilson,United Kingdom,2011-10-11,1,6,17.34,Bronze,0.0
+12836,Olivia Evans,United Kingdom,2011-02-01,2,6,45.3,Silver,0.05
+12838,Olivia Roberts,United Kingdom,2011-11-06,1,2,2.5,Bronze,0.0
+12839,Olivia Walker,United Kingdom,2011-05-25,2,16,55.6,Silver,0.05
+12843,Oliver Taylor,United Kingdom,2011-06-15,1,1,7.95,Bronze,0.0
+12847,Oliver Thomas,United Kingdom,2011-11-17,1,1,0.95,Bronze,0.0
+12849,Oliver Walker,United Kingdom,2011-03-16,1,19,22.89,Bronze,0.0
+12852,Sophia Brown,United Kingdom,2011-02-18,1,2,25.5,Bronze,0.0
+12854,Sophia Wilson,United Kingdom,2011-01-25,1,2,5.9,Bronze,0.0
+12865,Lucas Davies,Austria,2011-11-13,1,4,16.6,Bronze,0.0
+12867,Lucas Thomas,United Kingdom,2011-02-14,4,55,58.09,Gold,0.1
+12868,Lucas Roberts,United Kingdom,2010-12-01,3,28,44.44,Silver,0.05
+12872,Mia Brown,United Kingdom,2010-12-09,1,2,19.9,Bronze,0.0
+12877,Mia Thomas,United Kingdom,2011-11-15,1,1,2.08,Bronze,0.0
+12883,Ethan Taylor,United Kingdom,2011-11-15,2,4,31.8,Silver,0.05
+12885,Ethan Davies,United Kingdom,2011-08-08,1,12,15.0,Bronze,0.0
+12909,Liam Walker,United Kingdom,2011-10-31,2,72,94.8,Silver,0.05
+12910,Emma Smith,United Kingdom,2011-04-12,1,24,10.08,Bronze,0.0
+12915,Emma Davies,United Kingdom,2011-07-14,1,6,19.5,Bronze,0.0
+12916,Emma Evans,United Kingdom,2011-01-23,1,3,29.85,Bronze,0.0
+12917,Emma Thomas,United Kingdom,2011-08-03,1,60,297.0,Bronze,0.0
+12920,Noah Smith,United Kingdom,2011-11-22,1,1,0.75,Bronze,0.0
+12921,Noah Johnson,United Kingdom,2011-11-30,6,76,129.1,Platinum,0.15
+12922,Noah Brown,United Kingdom,2011-07-01,1,12,35.4,Bronze,0.0
+12933,Olivia Taylor,United Kingdom,2011-11-15,2,3,9.45,Silver,0.05
+12940,Oliver Smith,United Kingdom,2011-10-16,1,16,30.84,Bronze,0.0
+12947,Oliver Thomas,United Kingdom,2011-07-19,1,6,12.6,Bronze,0.0
+12952,Sophia Brown,United Kingdom,2011-09-22,1,12,25.2,Bronze,0.0
+12953,Sophia Taylor,United Kingdom,2011-11-30,1,12,35.4,Bronze,0.0
+12955,Sophia Davies,United Kingdom,2011-09-08,1,12,39.0,Bronze,0.0
+12963,Lucas Taylor,United Kingdom,2011-11-16,2,15,49.65,Silver,0.05
+12967,Lucas Thomas,United Kingdom,2010-12-03,1,32,52.8,Bronze,0.0
+12970,Mia Smith,United Kingdom,2011-01-21,2,4,8.96,Silver,0.05
+12971,Mia Johnson,United Kingdom,2011-10-03,3,108,100.44,Silver,0.05
+12985,Ethan Davies,United Kingdom,2011-11-11,1,2,13.9,Bronze,0.0
+12989,Ethan Walker,United Kingdom,2011-07-05,1,72,151.2,Bronze,0.0
+13001,Liam Johnson,United Kingdom,2011-01-25,3,85,110.67,Silver,0.05
+13004,Liam Wilson,United Kingdom,2011-01-10,4,31,50.63,Gold,0.1
+13013,Emma Taylor,United Kingdom,2011-12-08,3,50,127.5,Silver,0.05
+13015,Emma Davies,United Kingdom,2011-10-17,1,4,15.8,Bronze,0.0
+13016,Emma Evans,United Kingdom,2011-08-08,1,12,17.4,Bronze,0.0
+13018,Emma Roberts,United Kingdom,2011-11-13,4,33,95.95,Gold,0.1
+13023,Noah Taylor,United Kingdom,2011-08-02,1,12,10.2,Bronze,0.0
+13032,Olivia Brown,United Kingdom,2011-10-18,1,10,16.5,Bronze,0.0
+13035,Olivia Davies,United Kingdom,2011-09-27,1,48,69.6,Bronze,0.0
+13037,Olivia Thomas,United Kingdom,2011-07-24,1,20,41.6,Bronze,0.0
+13038,Olivia Roberts,United Kingdom,2011-02-22,1,12,15.0,Bronze,0.0
+13047,Oliver Thomas,United Kingdom,2011-10-14,2,6,35.6,Silver,0.05
+13048,Oliver Roberts,United Kingdom,2011-08-18,1,10,16.5,Bronze,0.0
+13050,Sophia Smith,United Kingdom,2010-12-16,2,10,48.6,Silver,0.05
+13055,Sophia Davies,United Kingdom,2011-09-22,1,4,19.8,Bronze,0.0
+13058,Sophia Roberts,United Kingdom,2011-10-12,1,6,32.7,Bronze,0.0
+13066,Lucas Evans,United Kingdom,2011-11-15,1,6,17.7,Bronze,0.0
+13069,Lucas Walker,United Kingdom,2010-12-13,3,15,10.13,Silver,0.05
+13078,Mia Roberts,United Kingdom,2011-01-11,4,62,194.34,Gold,0.1
+13079,Mia Walker,United Kingdom,2011-09-09,1,6,35.7,Bronze,0.0
+13081,Ethan Johnson,United Kingdom,2011-01-06,4,157,213.42,Gold,0.1
+13082,Ethan Brown,United Kingdom,2011-04-18,1,6,17.7,Bronze,0.0
+13089,Ethan Walker,United Kingdom,2011-12-05,13,233,404.89,Platinum,0.15
+13093,Amelia Taylor,United Kingdom,2011-01-13,3,113,140.7,Silver,0.05
+13094,Amelia Wilson,United Kingdom,2011-05-18,1,72,76.32,Bronze,0.0
+13097,Amelia Thomas,United Kingdom,2011-01-06,3,6,30.7,Silver,0.05
+13098,Amelia Roberts,United Kingdom,2011-11-10,9,281,548.85,Platinum,0.15
+13102,Liam Brown,United Kingdom,2011-03-20,1,12,19.8,Bronze,0.0
+13110,Emma Smith,United Kingdom,2011-10-17,1,2,13.9,Bronze,0.0
+13113,Emma Taylor,United Kingdom,2011-01-12,3,40,266.8,Silver,0.05
+13115,Emma Davies,United Kingdom,2011-06-08,1,12,10.2,Bronze,0.0
+13116,Emma Evans,United Kingdom,2011-07-24,1,25,10.5,Bronze,0.0
+13121,Noah Johnson,United Kingdom,2011-03-15,1,12,10.2,Bronze,0.0
+13124,Noah Wilson,United Kingdom,2010-12-15,2,13,13.95,Silver,0.05
+13126,Noah Evans,United Kingdom,2011-12-05,1,24,4.56,Bronze,0.0
+13134,Olivia Wilson,United Kingdom,2011-04-19,1,6,25.5,Bronze,0.0
+13137,Olivia Thomas,United Kingdom,2011-10-30,6,35,62.46,Platinum,0.15
+13139,Olivia Walker,United Kingdom,2011-11-07,3,30,76.5,Silver,0.05
+13140,Oliver Smith,United Kingdom,2011-08-23,1,3,11.85,Bronze,0.0
+13141,Oliver Johnson,United Kingdom,2011-05-09,2,30,63.3,Silver,0.05
+13148,Oliver Roberts,United Kingdom,2011-01-30,2,2,5.7,Silver,0.05
+13151,Sophia Johnson,United Kingdom,2011-02-17,1,2,8.5,Bronze,0.0
+13155,Sophia Davies,United Kingdom,2011-01-17,1,4,15.0,Bronze,0.0
+13158,Sophia Roberts,United Kingdom,2011-01-25,1,8,6.8,Bronze,0.0
+13162,Lucas Brown,United Kingdom,2011-01-09,1,4,39.8,Bronze,0.0
+13173,Mia Taylor,United Kingdom,2010-12-07,1,2,11.9,Bronze,0.0
+13174,Mia Wilson,United Kingdom,2011-01-27,2,19,57.65,Silver,0.05
+13176,Mia Evans,United Kingdom,2011-10-24,1,1,1.25,Bronze,0.0
+13178,Mia Roberts,United Kingdom,2011-05-09,2,20,41.6,Silver,0.05
+13184,Ethan Wilson,United Kingdom,2011-04-19,2,7,6.35,Silver,0.05
+13196,Amelia Evans,United Kingdom,2011-03-22,1,18,16.74,Bronze,0.0
+13198,Amelia Roberts,United Kingdom,2011-01-25,2,36,25.08,Silver,0.05
+13209,Liam Walker,United Kingdom,2011-11-09,4,32,81.7,Gold,0.1
+13212,Emma Brown,United Kingdom,2011-10-09,2,3,16.75,Silver,0.05
+13224,Noah Wilson,United Kingdom,2011-10-10,1,25,49.85,Bronze,0.0
+13230,Olivia Smith,United Kingdom,2011-11-10,2,4,5.0,Silver,0.05
+13232,Olivia Brown,United Kingdom,2011-11-13,1,2,2.5,Bronze,0.0
+13236,Olivia Evans,United Kingdom,2011-08-25,1,25,53.06,Bronze,0.0
+13240,Oliver Smith,United Kingdom,2011-03-27,1,4,11.8,Bronze,0.0
+13244,Oliver Wilson,United Kingdom,2011-09-08,1,2,3.3,Bronze,0.0
+13246,Oliver Evans,United Kingdom,2011-05-17,1,2,1.7,Bronze,0.0
+13253,Sophia Taylor,United Kingdom,2011-07-06,1,12,4.68,Bronze,0.0
+13263,Lucas Taylor,United Kingdom,2011-12-01,10,25,44.55,Platinum,0.15
+13267,Lucas Thomas,United Kingdom,2011-12-07,2,16,85.2,Silver,0.05
+13269,Lucas Walker,United Kingdom,2011-11-18,2,72,32.64,Silver,0.05
+13279,Mia Walker,United Kingdom,2011-09-22,1,24,9.36,Bronze,0.0
+13285,Ethan Davies,United Kingdom,2011-02-22,2,22,21.54,Silver,0.05
+13294,Amelia Wilson,United Kingdom,2011-06-03,1,6,17.7,Bronze,0.0
+13297,Amelia Thomas,United Kingdom,2011-11-16,1,9,44.55,Bronze,0.0
+13310,Emma Smith,United Kingdom,2011-05-17,1,6,17.7,Bronze,0.0
+13317,Emma Thomas,United Kingdom,2011-10-04,1,12,15.0,Bronze,0.0
+13318,Emma Roberts,United Kingdom,2011-12-04,1,20,75.0,Bronze,0.0
+13319,Emma Walker,United Kingdom,2011-01-04,3,14,64.5,Silver,0.05
+13320,Noah Smith,United Kingdom,2011-08-25,1,16,31.8,Bronze,0.0
+13323,Noah Taylor,United Kingdom,2011-11-07,1,6,29.7,Bronze,0.0
+13330,Olivia Smith,United Kingdom,2011-01-28,2,20,40.3,Silver,0.05
+13334,Olivia Wilson,United Kingdom,2011-09-18,1,12,25.2,Bronze,0.0
+13341,Oliver Johnson,United Kingdom,2011-03-24,1,12,23.4,Bronze,0.0
+13347,Oliver Thomas,United Kingdom,2011-09-30,1,24,30.0,Bronze,0.0
+13354,Sophia Wilson,United Kingdom,2011-09-29,1,12,17.4,Bronze,0.0
+13356,Sophia Evans,United Kingdom,2011-09-20,1,12,10.2,Bronze,0.0
+13362,Lucas Brown,United Kingdom,2011-10-18,1,12,25.2,Bronze,0.0
+13368,Lucas Roberts,United Kingdom,2011-03-28,1,24,13.2,Bronze,0.0
+13379,Mia Walker,United Kingdom,2011-11-13,1,12,3.48,Bronze,0.0
+13381,Ethan Johnson,United Kingdom,2011-05-16,2,24,25.2,Silver,0.05
+13384,Ethan Wilson,United Kingdom,2011-06-14,2,13,27.75,Silver,0.05
+13394,Amelia Wilson,United Kingdom,2011-07-11,2,24,34.8,Silver,0.05
+13408,Liam Roberts,United Kingdom,2011-11-03,4,70,91.26,Gold,0.1
+13414,Emma Wilson,United Kingdom,2011-07-29,1,12,15.0,Bronze,0.0
+13416,Emma Evans,United Kingdom,2011-09-19,1,4,34.0,Bronze,0.0
+13418,Emma Roberts,United Kingdom,2011-04-01,1,12,5.04,Bronze,0.0
+13425,Noah Davies,United Kingdom,2011-02-18,2,15,43.37,Silver,0.05
+13426,Noah Evans,United Kingdom,2011-11-13,3,30,38.1,Silver,0.05
+13428,Noah Roberts,United Kingdom,2011-11-29,1,4,5.0,Bronze,0.0
+13430,Olivia Smith,United Kingdom,2011-11-21,2,16,38.8,Silver,0.05
+13431,Olivia Johnson,United Kingdom,2011-09-12,1,6,17.34,Bronze,0.0
+13437,Olivia Thomas,United Kingdom,2011-11-08,1,12,10.2,Bronze,0.0
+13448,Oliver Roberts,United Kingdom,2011-11-23,1,24,50.4,Bronze,0.0
+13450,Sophia Smith,United Kingdom,2011-09-11,1,12,19.8,Bronze,0.0
+13458,Sophia Roberts,United Kingdom,2011-01-06,3,59,52.2,Silver,0.05
+13461,Lucas Johnson,United Kingdom,2011-06-29,1,20,41.6,Bronze,0.0
+13467,Lucas Thomas,United Kingdom,2011-11-03,1,3,1.65,Bronze,0.0
+13468,Lucas Roberts,United Kingdom,2011-11-10,4,17,52.1,Gold,0.1
+13471,Mia Johnson,United Kingdom,2011-12-04,1,10,12.5,Bronze,0.0
+13474,Mia Wilson,United Kingdom,2011-04-17,1,2,5.9,Bronze,0.0
+13475,Mia Davies,United Kingdom,2011-05-06,1,12,17.4,Bronze,0.0
+13481,Ethan Johnson,United Kingdom,2011-03-28,1,6,12.6,Bronze,0.0
+13488,Ethan Roberts,United Kingdom,2011-01-12,3,25,83.55,Silver,0.05
+13491,Amelia Johnson,United Kingdom,2011-02-02,1,25,10.5,Bronze,0.0
+13500,Liam Smith,United Kingdom,2011-11-03,1,12,25.2,Bronze,0.0
+13501,Liam Johnson,Switzerland,2011-02-24,1,12,10.2,Bronze,0.0
+13510,Emma Smith,United Kingdom,2011-06-09,1,48,40.8,Bronze,0.0
+13521,Noah Johnson,United Kingdom,2011-11-29,2,7,11.45,Silver,0.05
+13523,Noah Taylor,United Kingdom,2011-10-24,4,75,154.89,Gold,0.1
+13533,Olivia Taylor,United Kingdom,2011-03-17,2,5,6.25,Silver,0.05
+13536,Olivia Evans,United Kingdom,2011-11-13,3,23,73.19,Silver,0.05
+13539,Olivia Walker,United Kingdom,2011-02-03,1,6,22.5,Bronze,0.0
+13544,Oliver Wilson,United Kingdom,2011-10-31,1,1,4.95,Bronze,0.0
+13546,Oliver Evans,United Kingdom,2011-05-23,1,5,4.25,Bronze,0.0
+13548,Oliver Roberts,United Kingdom,2011-09-04,1,1,2.95,Bronze,0.0
+13552,Sophia Brown,United Kingdom,2011-05-18,1,12,15.0,Bronze,0.0
+13555,Sophia Davies,United Kingdom,2011-05-22,1,48,20.16,Bronze,0.0
+13562,Lucas Brown,United Kingdom,2011-04-08,2,22,84.9,Silver,0.05
+13563,Lucas Taylor,United Kingdom,2011-07-22,1,6,12.48,Bronze,0.0
+13564,Lucas Wilson,United Kingdom,2010-12-20,1,10,4.2,Bronze,0.0
+13566,Lucas Evans,United Kingdom,2011-10-30,1,2,4.16,Bronze,0.0
+13571,Mia Johnson,United Kingdom,2011-09-08,1,3,6.24,Bronze,0.0
+13572,Mia Brown,United Kingdom,2011-05-18,1,14,45.3,Bronze,0.0
+13575,Mia Davies,United Kingdom,2011-09-30,1,6,17.7,Bronze,0.0
+13576,Mia Evans,United Kingdom,2011-09-29,1,72,244.08,Bronze,0.0
+13577,Mia Thomas,United Kingdom,2011-04-12,1,10,8.5,Bronze,0.0
+13593,Amelia Taylor,United Kingdom,2011-01-07,2,20,34.2,Silver,0.05
+13596,Amelia Evans,United Kingdom,2011-11-27,2,39,60.75,Silver,0.05
+13599,Amelia Walker,United Kingdom,2011-05-25,1,8,23.6,Bronze,0.0
+13606,Liam Evans,United Kingdom,2011-04-10,1,1,3.75,Bronze,0.0
+13607,Liam Thomas,United Kingdom,2011-10-30,1,2,1.26,Bronze,0.0
+13617,Emma Thomas,United Kingdom,2011-10-30,1,2,5.9,Bronze,0.0
+13623,Noah Taylor,United Kingdom,2011-04-03,1,1,0.42,Bronze,0.0
+13626,Noah Evans,United Kingdom,2011-04-01,1,24,6.96,Bronze,0.0
+13627,Noah Thomas,United Kingdom,2011-05-19,2,48,36.72,Silver,0.05
+13632,Olivia Brown,United Kingdom,2011-04-10,1,2,4.16,Bronze,0.0
+13636,Olivia Evans,United Kingdom,2011-04-01,1,24,20.4,Bronze,0.0
+13637,Olivia Thomas,United Kingdom,2011-04-27,1,6,7.5,Bronze,0.0
+13644,Oliver Wilson,United Kingdom,2011-08-26,1,36,15.12,Bronze,0.0
+13650,Sophia Smith,United Kingdom,2011-03-17,1,12,10.2,Bronze,0.0
+13654,Sophia Wilson,United Kingdom,2011-10-27,3,42,76.5,Silver,0.05
+13667,Lucas Thomas,United Kingdom,2011-07-13,1,2,0.84,Bronze,0.0
+13668,Lucas Roberts,United Kingdom,2011-10-13,6,29,72.75,Platinum,0.15
+13670,Mia Smith,United Kingdom,2011-09-25,1,16,20.0,Bronze,0.0
+13673,Mia Taylor,United Kingdom,2011-11-07,1,1,2.55,Bronze,0.0
+13680,Ethan Smith,United Kingdom,2011-10-31,1,4,8.4,Bronze,0.0
+13694,Amelia Wilson,United Kingdom,2011-06-09,1,20,25.0,Bronze,0.0
+13700,Liam Smith,United Kingdom,2011-03-13,1,1,0.55,Bronze,0.0
+13704,Liam Wilson,United Kingdom,2011-09-13,1,24,13.2,Bronze,0.0
+13705,Liam Davies,United Kingdom,2010-12-01,1,1,165.0,Bronze,0.0
+13708,Liam Roberts,United Kingdom,2011-03-13,1,25,10.5,Bronze,0.0
+13709,Liam Walker,United Kingdom,2011-01-28,2,20,54.6,Silver,0.05
+13717,Emma Thomas,United Kingdom,2011-11-07,1,10,16.5,Bronze,0.0
+13719,Emma Walker,United Kingdom,2011-05-18,1,12,15.0,Bronze,0.0
+13723,Noah Taylor,United Kingdom,2011-05-06,1,5,19.75,Bronze,0.0
+13730,Olivia Smith,United Kingdom,2011-07-01,2,14,40.4,Silver,0.05
+13736,Olivia Evans,United Kingdom,2011-03-24,1,1,2.95,Bronze,0.0
+13737,Olivia Thomas,United Kingdom,2011-05-23,1,5,13.91,Bronze,0.0
+13742,Oliver Brown,United Kingdom,2011-01-23,4,12,64.6,Gold,0.1
+13744,Oliver Wilson,United Kingdom,2011-02-20,1,20,25.0,Bronze,0.0
+13755,Sophia Davies,United Kingdom,2011-11-21,1,4,11.56,Bronze,0.0
+13756,Sophia Evans,United Kingdom,2011-05-18,1,4,15.0,Bronze,0.0
+13764,Lucas Wilson,United Kingdom,2011-01-06,1,25,10.5,Bronze,0.0
+13767,Lucas Thomas,United Kingdom,2011-04-01,3,44,119.48,Silver,0.05
+13769,Lucas Walker,United Kingdom,2011-01-17,2,9,32.55,Silver,0.05
+13777,Mia Thomas,United Kingdom,2011-11-15,2,156,234.84,Silver,0.05
+13780,Ethan Smith,United Kingdom,2011-12-02,1,6,9.18,Bronze,0.0
+13782,Ethan Brown,United Kingdom,2011-10-02,2,4,9.08,Silver,0.05
+13784,Ethan Wilson,United Kingdom,2011-10-13,1,48,40.8,Bronze,0.0
+13798,Amelia Roberts,United Kingdom,2011-10-07,6,382,810.5,Platinum,0.15
+13799,Amelia Walker,United Kingdom,2011-02-18,1,2,19.9,Bronze,0.0
+13800,Liam Smith,United Kingdom,2011-02-03,1,6,17.7,Bronze,0.0
+13802,Liam Brown,United Kingdom,2011-03-30,1,96,69.12,Bronze,0.0
+13815,Emma Davies,Germany,2011-01-25,1,6,17.7,Bronze,0.0
+13821,Noah Johnson,United Kingdom,2011-03-23,2,2,9.7,Silver,0.05
+13826,Noah Evans,United Kingdom,2011-06-16,1,8,15.6,Bronze,0.0
+13828,Noah Roberts,United Kingdom,2011-11-17,1,10,16.5,Bronze,0.0
+13842,Oliver Brown,United Kingdom,2010-12-08,3,21,41.85,Silver,0.05
+13850,Sophia Smith,United Kingdom,2011-08-02,1,22,36.3,Bronze,0.0
+13851,Sophia Johnson,United Kingdom,2011-08-03,1,96,101.76,Bronze,0.0
+13853,Sophia Taylor,United Kingdom,2011-10-13,1,6,40.5,Bronze,0.0
+13854,Sophia Wilson,United Kingdom,2011-02-10,1,16,175.2,Bronze,0.0
+13860,Lucas Smith,United Kingdom,2011-11-25,1,2,19.9,Bronze,0.0
+13862,Lucas Brown,United Kingdom,2011-07-08,2,66,70.86,Silver,0.05
+13868,Lucas Roberts,United Kingdom,2011-11-01,1,6,47.7,Bronze,0.0
+13869,Lucas Walker,United Kingdom,2011-08-08,1,11,13.75,Bronze,0.0
+13871,Mia Johnson,United Kingdom,2011-10-25,3,30,52.08,Silver,0.05
+13880,Ethan Smith,United Kingdom,2011-04-15,2,15,32.25,Silver,0.05
+13881,Ethan Johnson,United Kingdom,2011-10-17,2,116,226.2,Silver,0.05
+13882,Ethan Brown,United Kingdom,2011-11-28,2,83,58.85,Silver,0.05
+13888,Ethan Roberts,United Kingdom,2011-05-05,1,2,9.9,Bronze,0.0
+13890,Amelia Smith,United Kingdom,2011-12-01,1,2,3.1,Bronze,0.0
+13895,Amelia Davies,United Kingdom,2011-11-11,1,12,15.0,Bronze,0.0
+13900,Liam Smith,United Kingdom,2011-05-31,1,12,15.0,Bronze,0.0
+13901,Liam Johnson,United Kingdom,2011-03-28,2,32,55.2,Silver,0.05
+13904,Liam Wilson,United Kingdom,2011-02-18,1,12,7.8,Bronze,0.0
+13908,Liam Roberts,United Kingdom,2011-05-09,1,6,15.3,Bronze,0.0
+13911,Emma Johnson,United Kingdom,2011-02-04,2,18,45.3,Silver,0.05
+13918,Emma Roberts,United Kingdom,2011-03-31,1,12,30.6,Bronze,0.0
+13924,Noah Wilson,United Kingdom,2011-12-08,1,36,14.04,Bronze,0.0
+13931,Olivia Johnson,United Kingdom,2011-03-04,1,12,23.4,Bronze,0.0
+13934,Olivia Wilson,United Kingdom,2011-03-21,1,12,35.4,Bronze,0.0
+13940,Oliver Smith,United Kingdom,2011-10-06,1,12,20.28,Bronze,0.0
+13949,Oliver Walker,United Kingdom,2011-10-05,2,26,30.68,Silver,0.05
+13952,Sophia Brown,United Kingdom,2011-05-06,1,15,44.25,Bronze,0.0
+13954,Sophia Wilson,United Kingdom,2011-12-08,1,2,31.9,Bronze,0.0
+13955,Sophia Davies,United Kingdom,2011-02-07,1,12,15.0,Bronze,0.0
+13959,Sophia Walker,United Kingdom,2011-03-03,2,3,9.59,Silver,0.05
+13969,Lucas Walker,United Kingdom,2011-10-11,6,26,50.48,Platinum,0.15
+13975,Mia Davies,United Kingdom,2011-03-08,2,24,16.8,Silver,0.05
+13979,Mia Walker,United Kingdom,2011-09-27,1,6,14.94,Bronze,0.0
+13983,Ethan Taylor,United Kingdom,2010-12-08,1,25,10.5,Bronze,0.0
+13985,Ethan Davies,United Kingdom,2011-11-07,3,22,54.1,Silver,0.05
+13988,Ethan Roberts,United Kingdom,2011-05-23,2,40,19.76,Silver,0.05
+13989,Ethan Walker,United Kingdom,2011-10-05,1,36,45.0,Bronze,0.0
+13993,Amelia Taylor,United Kingdom,2011-10-06,2,9,59.55,Silver,0.05
+13994,Amelia Wilson,United Kingdom,2011-10-03,2,8,43.6,Silver,0.05
+13999,Amelia Walker,United Kingdom,2011-05-09,1,10,20.8,Bronze,0.0
+14000,Liam Smith,United Kingdom,2011-05-12,1,80,33.6,Bronze,0.0
+14004,Liam Wilson,United Kingdom,2011-09-22,1,48,40.8,Bronze,0.0
+14005,Liam Davies,United Kingdom,2011-09-25,1,24,4.56,Bronze,0.0
+14016,Emma Evans,EIRE,2011-07-01,1,7,50.85,Bronze,0.0
+14022,Noah Brown,United Kingdom,2011-04-28,1,25,10.5,Bronze,0.0
+14030,Olivia Smith,United Kingdom,2011-11-21,4,18,20.34,Gold,0.1
+14032,Olivia Brown,United Kingdom,2011-05-17,1,6,15.3,Bronze,0.0
+14034,Olivia Wilson,United Kingdom,2011-07-05,1,4,87.8,Bronze,0.0
+14038,Olivia Roberts,United Kingdom,2011-05-16,2,22,26.7,Silver,0.05
+14039,Olivia Walker,United Kingdom,2011-11-06,1,10,16.5,Bronze,0.0
+14040,Oliver Smith,United Kingdom,2011-08-14,1,2,7.5,Bronze,0.0
+14044,Oliver Wilson,United Kingdom,2011-11-13,2,2,4.9,Silver,0.05
+14049,Oliver Walker,United Kingdom,2011-11-23,2,12,24.3,Silver,0.05
+14051,Sophia Johnson,United Kingdom,2010-12-08,2,28,166.6,Silver,0.05
+14056,Sophia Evans,United Kingdom,2011-11-24,5,23,51.65,Gold,0.1
+14057,Sophia Thomas,United Kingdom,2011-10-04,3,42,57.3,Silver,0.05
+14060,Lucas Smith,United Kingdom,2011-07-17,1,10,8.5,Bronze,0.0
+14071,Mia Johnson,United Kingdom,2011-10-28,1,2,0.84,Bronze,0.0
+14077,Mia Thomas,United Kingdom,2011-03-10,1,8,3.36,Bronze,0.0
+14081,Ethan Johnson,United Kingdom,2011-02-10,1,1,8.5,Bronze,0.0
+14082,Ethan Brown,United Kingdom,2010-12-10,1,1,3.75,Bronze,0.0
+14083,Ethan Taylor,United Kingdom,2010-12-03,1,4,7.6,Bronze,0.0
+14085,Ethan Davies,United Kingdom,2011-01-20,4,26,48.9,Gold,0.1
+14087,Ethan Thomas,United Kingdom,2011-12-07,1,2,2.5,Bronze,0.0
+14088,Ethan Roberts,United Kingdom,2011-11-02,1,24,81.36,Bronze,0.0
+14092,Amelia Brown,United Kingdom,2011-11-16,1,12,19.8,Bronze,0.0
+14093,Amelia Taylor,United Kingdom,2011-11-27,1,2,2.5,Bronze,0.0
+14096,Amelia Evans,United Kingdom,2011-10-10,13,58,278.92,Platinum,0.15
+14098,Amelia Roberts,United Kingdom,2011-11-03,1,1,2.08,Bronze,0.0
+14099,Amelia Walker,United Kingdom,2011-01-14,2,3,14.4,Silver,0.05
+14108,Liam Roberts,United Kingdom,2011-08-30,1,6,15.3,Bronze,0.0
+14110,Emma Smith,United Kingdom,2011-10-28,1,10,16.5,Bronze,0.0
+14112,Emma Brown,United Kingdom,2011-08-01,1,24,30.0,Bronze,0.0
+14116,Emma Evans,United Kingdom,2011-08-10,1,12,15.0,Bronze,0.0
+14121,Noah Johnson,United Kingdom,2011-11-10,2,26,92.96,Silver,0.05
+14125,Noah Davies,United Kingdom,2011-11-11,2,18,39.9,Silver,0.05
+14132,Olivia Brown,United Kingdom,2011-11-04,2,24,20.4,Silver,0.05
+14138,Olivia Roberts,United Kingdom,2011-10-07,1,24,9.36,Bronze,0.0
+14140,Oliver Smith,United Kingdom,2011-11-08,1,24,10.08,Bronze,0.0
+14145,Oliver Davies,United Kingdom,2011-07-04,1,60,297.0,Bronze,0.0
+14146,Oliver Evans,United Kingdom,2011-12-01,2,18,34.86,Silver,0.05
+14154,Sophia Wilson,United Kingdom,2011-04-14,1,25,10.5,Bronze,0.0
+14156,Sophia Evans,EIRE,2011-10-12,8,650,1599.64,Platinum,0.15
+14157,Sophia Thomas,United Kingdom,2011-02-27,1,6,4.5,Bronze,0.0
+14159,Sophia Walker,United Kingdom,2011-10-18,9,61,71.86,Platinum,0.15
+14161,Lucas Johnson,United Kingdom,2011-05-08,1,2,4.2,Bronze,0.0
+14167,Lucas Thomas,United Kingdom,2011-01-12,1,3,12.75,Bronze,0.0
+14171,Mia Johnson,United Kingdom,2011-09-02,1,1,3.75,Bronze,0.0
+14174,Mia Wilson,United Kingdom,2011-11-06,1,6,3.9,Bronze,0.0
+14175,Mia Davies,United Kingdom,2011-01-14,2,24,26.88,Silver,0.05
+14178,Mia Roberts,United Kingdom,2011-10-30,3,4,11.2,Silver,0.05
+14179,Mia Walker,United Kingdom,2011-10-30,1,1,1.45,Bronze,0.0
+14180,Ethan Smith,United Kingdom,2011-02-01,1,2,17.0,Bronze,0.0
+14188,Ethan Roberts,United Kingdom,2011-08-22,1,20,41.6,Bronze,0.0
+14189,Ethan Walker,United Kingdom,2011-11-10,4,32,80.4,Gold,0.1
+14194,Amelia Wilson,United Kingdom,2011-12-05,3,38,41.46,Silver,0.05
+14198,Amelia Roberts,United Kingdom,2011-07-17,1,3,17.85,Bronze,0.0
+14201,Liam Johnson,United Kingdom,2011-05-08,1,10,16.5,Bronze,0.0
+14205,Liam Davies,United Kingdom,2011-03-20,1,2,15.9,Bronze,0.0
+14210,Emma Smith,United Kingdom,2010-12-03,2,22,37.7,Silver,0.05
+14211,Emma Johnson,United Kingdom,2011-10-17,2,14,50.54,Silver,0.05
+14217,Emma Thomas,United Kingdom,2011-04-08,2,14,49.7,Silver,0.05
+14220,Noah Smith,United Kingdom,2011-04-06,1,8,39.6,Bronze,0.0
+14223,Noah Taylor,United Kingdom,2011-03-20,1,2,15.9,Bronze,0.0
+14227,Noah Thomas,United Kingdom,2011-11-13,2,29,57.05,Silver,0.05
+14229,Noah Walker,United Kingdom,2011-10-19,1,48,122.4,Bronze,0.0
+14231,Olivia Johnson,United Kingdom,2011-04-21,1,10,20.8,Bronze,0.0
+14232,Olivia Brown,United Kingdom,2011-03-20,1,6,15.3,Bronze,0.0
+14234,Olivia Wilson,United Kingdom,2011-11-17,2,36,17.16,Silver,0.05
+14235,Olivia Davies,United Kingdom,2011-07-05,1,32,81.6,Bronze,0.0
+14239,Olivia Walker,United Kingdom,2011-03-02,1,4,51.0,Bronze,0.0
+14243,Oliver Taylor,United Kingdom,2011-12-01,2,6,39.3,Silver,0.05
+14245,Oliver Davies,United Kingdom,2011-03-21,1,2,12.7,Bronze,0.0
+14250,Sophia Smith,United Kingdom,2011-12-02,2,16,44.76,Silver,0.05
+14257,Sophia Thomas,United Kingdom,2011-01-25,1,12,15.0,Bronze,0.0
+14264,Lucas Wilson,United Kingdom,2011-07-08,1,8,19.92,Bronze,0.0
+14265,Lucas Davies,Unspecified,2011-08-22,1,2,13.3,Bronze,0.0
+14267,Lucas Thomas,United Kingdom,2011-03-24,1,12,45.0,Bronze,0.0
+14273,Mia Taylor,United Kingdom,2011-07-26,1,6,15.3,Bronze,0.0
+14276,Mia Evans,United Kingdom,2011-09-02,1,10,20.8,Bronze,0.0
+14280,Ethan Smith,United Kingdom,2011-05-27,1,12,5.04,Bronze,0.0
+14285,Ethan Davies,United Kingdom,2011-09-25,1,18,149.1,Bronze,0.0
+14286,Ethan Evans,United Kingdom,2011-11-16,1,12,34.68,Bronze,0.0
+14290,Amelia Smith,United Kingdom,2011-10-14,3,12,76.2,Silver,0.05
+14291,Amelia Johnson,United Kingdom,2011-10-04,4,46,94.68,Gold,0.1
+14295,Amelia Davies,United Kingdom,2011-10-30,1,24,50.4,Bronze,0.0
+14298,Amelia Roberts,United Kingdom,2011-10-18,6,224,160.88,Platinum,0.15
+14299,Amelia Walker,United Kingdom,2011-01-25,4,78,126.54,Gold,0.1
+14305,Liam Davies,United Kingdom,2011-07-27,1,2,15.8,Bronze,0.0
+14306,Liam Evans,United Kingdom,2011-10-19,1,12,75.0,Bronze,0.0
+14307,Liam Thomas,United Kingdom,2011-07-28,1,25,10.5,Bronze,0.0
+14309,Liam Walker,United Kingdom,2011-12-01,1,12,19.8,Bronze,0.0
+14315,Emma Davies,United Kingdom,2011-03-18,3,22,57.3,Silver,0.05
+14323,Noah Taylor,United Kingdom,2011-04-15,1,12,5.04,Bronze,0.0
+14329,Noah Walker,United Kingdom,2011-10-21,1,12,15.0,Bronze,0.0
+14333,Olivia Taylor,United Kingdom,2011-10-03,1,3,18.75,Bronze,0.0
+14334,Olivia Wilson,United Kingdom,2011-11-23,1,12,10.2,Bronze,0.0
+14336,Olivia Evans,United Kingdom,2011-11-23,1,10,20.8,Bronze,0.0
+14344,Oliver Wilson,United Kingdom,2011-08-04,1,1,1.45,Bronze,0.0
+14352,Sophia Brown,United Kingdom,2011-03-11,1,2,15.9,Bronze,0.0
+14364,Lucas Wilson,United Kingdom,2011-06-05,1,100,179.0,Bronze,0.0
+14367,Lucas Thomas,United Kingdom,2011-10-19,4,49,136.45,Gold,0.1
+14382,Ethan Brown,United Kingdom,2011-11-13,1,1,0.85,Bronze,0.0
+14383,Ethan Taylor,United Kingdom,2011-11-01,2,25,19.71,Silver,0.05
+14387,Ethan Thomas,United Kingdom,2011-11-07,1,2,8.5,Bronze,0.0
+14388,Ethan Roberts,United Kingdom,2010-12-02,1,10,12.5,Bronze,0.0
+14389,Ethan Walker,United Kingdom,2011-06-02,1,10,16.5,Bronze,0.0
+14390,Amelia Smith,United Kingdom,2011-10-14,4,11,44.83,Gold,0.1
+14395,Amelia Davies,United Kingdom,2011-10-10,4,10,31.7,Gold,0.1
+14396,Amelia Evans,United Kingdom,2011-10-05,1,9,24.33,Bronze,0.0
+14397,Amelia Thomas,United Kingdom,2011-10-14,1,12,11.4,Bronze,0.0
+14401,Liam Johnson,United Kingdom,2011-12-05,2,48,44.16,Silver,0.05
+14404,Liam Wilson,United Kingdom,2011-08-23,1,4,34.0,Bronze,0.0
+14408,Liam Roberts,United Kingdom,2011-08-01,1,48,60.0,Bronze,0.0
+14410,Emma Smith,United Kingdom,2011-03-31,2,6,11.7,Silver,0.05
+14411,Emma Johnson,United Kingdom,2011-02-02,1,24,82.8,Bronze,0.0
+14414,Emma Wilson,United Kingdom,2011-08-22,1,24,4.56,Bronze,0.0
+14415,Emma Davies,United Kingdom,2011-04-19,2,17,25.4,Silver,0.05
+14419,Emma Walker,United Kingdom,2011-11-29,1,1,2.1,Bronze,0.0
+14421,Noah Johnson,United Kingdom,2011-05-12,1,12,5.04,Bronze,0.0
+14422,Noah Brown,United Kingdom,2011-10-17,1,6,24.9,Bronze,0.0
+14428,Noah Roberts,United Kingdom,2011-01-18,2,3,8.85,Silver,0.05
+14432,Olivia Brown,United Kingdom,2011-10-02,2,8,8.44,Silver,0.05
+14440,Oliver Smith,United Kingdom,2011-01-27,1,32,81.6,Bronze,0.0
+14446,Oliver Evans,United Kingdom,2011-04-07,2,30,47.88,Silver,0.05
+14449,Oliver Walker,United Kingdom,2011-10-06,1,1,1.25,Bronze,0.0
+14450,Sophia Smith,United Kingdom,2011-01-23,1,4,11.8,Bronze,0.0
+14456,Sophia Evans,United Kingdom,2011-12-04,4,47,21.91,Gold,0.1
+14461,Lucas Johnson,United Kingdom,2011-06-14,1,3,18.75,Bronze,0.0
+14462,Lucas Brown,United Kingdom,2011-08-11,1,6,12.48,Bronze,0.0
+14465,Lucas Davies,United Kingdom,2011-04-07,1,1,3.25,Bronze,0.0
+14467,Lucas Thomas,United Kingdom,2011-10-24,1,2,2.9,Bronze,0.0
+14472,Mia Brown,United Kingdom,2011-08-28,1,3,8.85,Bronze,0.0
+14482,Ethan Brown,United Kingdom,2011-11-09,1,1,3.75,Bronze,0.0
+14484,Ethan Wilson,United Kingdom,2011-10-20,1,10,8.2,Bronze,0.0
+14485,Ethan Davies,United Kingdom,2011-11-01,1,1,1.69,Bronze,0.0
+14487,Ethan Thomas,United Kingdom,2011-10-30,3,16,19.57,Silver,0.05
+14496,Amelia Evans,United Kingdom,2010-12-01,1,24,102.0,Bronze,0.0
+14499,Amelia Walker,United Kingdom,2011-11-13,2,7,11.55,Silver,0.05
+14502,Liam Brown,United Kingdom,2011-10-02,6,13,10.01,Platinum,0.15
+14503,Liam Taylor,United Kingdom,2011-06-14,2,12,47.38,Silver,0.05
+14504,Liam Wilson,United Kingdom,2011-03-25,1,1,0.42,Bronze,0.0
+14505,Liam Davies,United Kingdom,2011-11-22,2,5,5.05,Silver,0.05
+14506,Liam Evans,United Kingdom,2011-10-04,1,5,19.94,Bronze,0.0
+14511,Emma Johnson,United Kingdom,2011-11-28,1,12,23.4,Bronze,0.0
+14524,Noah Wilson,United Kingdom,2011-03-03,2,7,23.8,Silver,0.05
+14525,Noah Davies,United Kingdom,2011-10-27,2,37,22.94,Silver,0.05
+14527,Noah Thomas,United Kingdom,2011-10-13,6,22,58.8,Platinum,0.15
+14528,Noah Roberts,United Kingdom,2011-11-02,1,6,9.9,Bronze,0.0
+14530,Olivia Smith,United Kingdom,2011-02-16,1,48,40.8,Bronze,0.0
+14532,Olivia Brown,United Kingdom,2011-02-27,1,2,15.9,Bronze,0.0
+14533,Olivia Taylor,United Kingdom,2011-10-02,2,156,87.0,Silver,0.05
+14534,Olivia Wilson,United Kingdom,2011-10-05,3,9,7.96,Silver,0.05
+14536,Olivia Evans,United Kingdom,2011-03-25,1,1,2.55,Bronze,0.0
+14541,Oliver Johnson,United Kingdom,2011-01-27,1,5,9.55,Bronze,0.0
+14544,Oliver Wilson,United Kingdom,2011-11-15,1,6,2.52,Bronze,0.0
+14546,Oliver Evans,United Kingdom,2011-12-04,2,16,27.6,Silver,0.05
+14547,Oliver Thomas,United Kingdom,2011-11-06,1,6,7.5,Bronze,0.0
+14550,Sophia Smith,United Kingdom,2011-10-26,1,12,6.6,Bronze,0.0
+14554,Sophia Wilson,United Kingdom,2011-11-16,2,15,25.65,Silver,0.05
+14562,Lucas Brown,United Kingdom,2011-04-21,3,32,83.72,Silver,0.05
+14572,Mia Brown,United Kingdom,2011-10-30,2,18,22.38,Silver,0.05
+14577,Mia Thomas,United Kingdom,2011-04-21,1,2,8.5,Bronze,0.0
+14583,Ethan Taylor,United Kingdom,2011-06-07,1,12,12.3,Bronze,0.0
+14587,Ethan Thomas,United Kingdom,2011-01-12,5,47,27.61,Gold,0.1
+14591,Amelia Johnson,United Kingdom,2011-11-24,2,21,19.55,Silver,0.05
+14592,Amelia Brown,United Kingdom,2011-10-14,2,2,6.6,Silver,0.05
+14594,Amelia Wilson,United Kingdom,2010-12-01,1,1,7.95,Bronze,0.0
+14595,Amelia Davies,United Kingdom,2011-10-14,1,3,14.85,Bronze,0.0
+14606,Liam Evans,United Kingdom,2011-11-21,11,48,58.4,Platinum,0.15
+14607,Liam Thomas,United Kingdom,2011-10-24,1,468,182.52,Bronze,0.0
+14622,Noah Brown,United Kingdom,2011-06-08,1,12,30.3,Bronze,0.0
+14623,Noah Taylor,United Kingdom,2011-11-07,2,6,14.65,Silver,0.05
+14625,Noah Davies,United Kingdom,2010-12-13,1,4,15.8,Bronze,0.0
+14632,Olivia Brown,United Kingdom,2011-03-22,1,8,13.52,Bronze,0.0
+14633,Olivia Taylor,United Kingdom,2011-03-18,1,8,23.6,Bronze,0.0
+14643,Oliver Taylor,United Kingdom,2010-12-16,1,12,23.4,Bronze,0.0
+14646,Oliver Evans,Netherlands,2011-01-14,12,844,1302.96,Platinum,0.15
+14649,Oliver Walker,United Kingdom,2011-09-28,1,3,9.35,Bronze,0.0
+14651,Sophia Johnson,United Kingdom,2011-10-03,1,16,27.04,Bronze,0.0
+14655,Sophia Davies,United Kingdom,2011-05-01,1,100,179.0,Bronze,0.0
+14656,Sophia Evans,United Kingdom,2011-06-23,1,1,1.25,Bronze,0.0
+14658,Sophia Roberts,United Kingdom,2011-12-04,1,2,4.98,Bronze,0.0
+14659,Sophia Walker,United Kingdom,2011-01-28,2,12,16.0,Silver,0.05
+14664,Lucas Wilson,United Kingdom,2011-11-06,1,24,10.08,Bronze,0.0
+14665,Lucas Davies,United Kingdom,2011-02-02,1,2,17.0,Bronze,0.0
+14667,Lucas Thomas,United Kingdom,2011-03-10,2,18,41.3,Silver,0.05
+14669,Lucas Walker,United Kingdom,2011-04-12,1,1,8.25,Bronze,0.0
+14673,Mia Taylor,United Kingdom,2011-12-06,1,12,15.0,Bronze,0.0
+14675,Mia Davies,United Kingdom,2011-11-23,1,3,24.75,Bronze,0.0
+14680,Ethan Smith,United Kingdom,2011-01-06,2,304,556.8,Silver,0.05
+14684,Ethan Wilson,United Kingdom,2011-10-30,2,5,4.02,Silver,0.05
+14688,Ethan Roberts,United Kingdom,2011-05-25,1,10,31.7,Bronze,0.0
+14696,Amelia Evans,United Kingdom,2011-01-18,4,42,49.98,Gold,0.1
+14698,Amelia Roberts,United Kingdom,2011-12-08,1,1,2.08,Bronze,0.0
+14701,Liam Johnson,United Kingdom,2011-01-27,1,1,2.95,Bronze,0.0
+14702,Liam Brown,United Kingdom,2011-01-27,3,13,22.95,Silver,0.05
+14704,Liam Wilson,United Kingdom,2011-10-19,1,26,8.14,Bronze,0.0
+14708,Liam Roberts,United Kingdom,2010-12-06,2,36,35.4,Silver,0.05
+14709,Liam Walker,United Kingdom,2011-01-27,6,79,176.05,Platinum,0.15
+14710,Emma Smith,United Kingdom,2011-10-30,1,1,0.83,Bronze,0.0
+14711,Emma Johnson,United Kingdom,2011-11-29,4,9,22.38,Gold,0.1
+14713,Emma Taylor,United Kingdom,2011-03-10,2,16,13.44,Silver,0.05
+14716,Emma Evans,United Kingdom,2011-07-14,1,14,20.3,Bronze,0.0
+14719,Emma Walker,United Kingdom,2011-10-10,2,8,8.4,Silver,0.05
+14720,Noah Smith,United Kingdom,2011-12-04,2,9,32.55,Silver,0.05
+14725,Noah Davies,United Kingdom,2011-11-15,1,24,15.6,Bronze,0.0
+14730,Olivia Smith,United Kingdom,2011-10-05,4,27,39.53,Gold,0.1
+14732,Olivia Brown,United Kingdom,2011-12-01,3,14,50.8,Silver,0.05
+14733,Olivia Taylor,United Kingdom,2010-12-20,1,12,102.0,Bronze,0.0
+14735,Olivia Davies,United Kingdom,2010-12-16,3,40,95.6,Silver,0.05
+14737,Olivia Thomas,United Kingdom,2011-08-03,1,30,86.7,Bronze,0.0
+14739,Olivia Walker,United Kingdom,2011-12-05,1,40,102.0,Bronze,0.0
+14740,Oliver Smith,United Kingdom,2011-04-28,2,14,34.9,Silver,0.05
+14748,Oliver Roberts,United Kingdom,2010-12-06,1,4,15.0,Bronze,0.0
+14754,Sophia Wilson,United Kingdom,2011-10-26,1,20,8.4,Bronze,0.0
+14759,Sophia Walker,United Kingdom,2011-12-05,1,6,15.3,Bronze,0.0
+14762,Lucas Brown,United Kingdom,2011-03-21,1,20,33.0,Bronze,0.0
+14765,Lucas Davies,United Kingdom,2011-11-10,1,1,1.65,Bronze,0.0
+14766,Lucas Evans,United Kingdom,2011-12-01,3,20,56.4,Silver,0.05
+14769,Lucas Walker,United Kingdom,2011-01-19,5,52,115.38,Gold,0.1
+14776,Mia Evans,United Kingdom,2011-06-17,1,48,31.2,Bronze,0.0
+14790,Amelia Smith,United Kingdom,2011-03-31,2,22,26.7,Silver,0.05
+14796,Amelia Evans,United Kingdom,2011-11-17,7,64,89.29,Platinum,0.15
+14800,Liam Smith,United Kingdom,2010-12-05,2,9,17.91,Silver,0.05
+14803,Liam Taylor,United Kingdom,2011-06-30,1,2,1.9,Bronze,0.0
+14808,Liam Roberts,United Kingdom,2011-06-20,2,6,6.78,Silver,0.05
+14810,Emma Smith,United Kingdom,2010-12-05,1,6,9.9,Bronze,0.0
+14818,Emma Roberts,United Kingdom,2011-03-31,1,2,5.9,Bronze,0.0
+14842,Oliver Brown,United Kingdom,2011-10-27,2,8,34.8,Silver,0.05
+14849,Oliver Walker,United Kingdom,2011-10-06,3,24,50.1,Silver,0.05
+14852,Sophia Brown,United Kingdom,2011-07-22,1,6,15.3,Bronze,0.0
+14857,Sophia Thomas,United Kingdom,2011-07-14,1,2,12.7,Bronze,0.0
+14866,Lucas Evans,United Kingdom,2011-11-01,1,96,201.6,Bronze,0.0
+14867,Lucas Thomas,United Kingdom,2011-01-07,1,24,40.56,Bronze,0.0
+14868,Lucas Roberts,United Kingdom,2011-11-06,1,12,19.8,Bronze,0.0
+14871,Mia Johnson,United Kingdom,2011-06-14,1,3,11.25,Bronze,0.0
+14880,Ethan Smith,United Kingdom,2011-09-23,1,3,14.85,Bronze,0.0
+14883,Ethan Taylor,United Kingdom,2011-05-12,1,12,9.96,Bronze,0.0
+14891,Amelia Johnson,United Kingdom,2011-06-05,1,18,22.5,Bronze,0.0
+14894,Amelia Wilson,United Kingdom,2011-09-15,1,12,15.0,Bronze,0.0
+14895,Amelia Davies,United Kingdom,2011-02-22,2,10,51.7,Silver,0.05
+14896,Amelia Evans,United Kingdom,2010-12-09,1,3,5.07,Bronze,0.0
+14910,Emma Smith,United Kingdom,2011-10-16,1,5,14.75,Bronze,0.0
+14911,Emma Johnson,EIRE,2011-01-20,35,727,1062.94,Platinum,0.15
+14934,Olivia Wilson,Channel Islands,2011-03-02,2,14,42.9,Silver,0.05
+14936,Olivia Evans,Channel Islands,2011-10-05,3,31,105.45,Silver,0.05
+14944,Oliver Wilson,United Kingdom,2011-06-06,2,36,112.2,Silver,0.05
+14947,Oliver Thomas,United Kingdom,2011-08-01,1,8,20.4,Bronze,0.0
+14950,Sophia Smith,United Kingdom,2011-11-20,1,12,35.4,Bronze,0.0
+14952,Sophia Brown,United Kingdom,2011-10-11,1,24,90.0,Bronze,0.0
+14954,Sophia Wilson,United Kingdom,2011-11-27,1,1,2.95,Bronze,0.0
+14958,Sophia Roberts,United Kingdom,2011-04-08,1,2,9.9,Bronze,0.0
+14959,Sophia Walker,United Kingdom,2011-10-06,1,12,15.0,Bronze,0.0
+14961,Lucas Johnson,United Kingdom,2011-07-08,3,32,49.96,Silver,0.05
+14963,Lucas Taylor,United Kingdom,2011-10-13,1,3,4.95,Bronze,0.0
+14966,Lucas Evans,United Kingdom,2011-11-25,1,2,9.9,Bronze,0.0
+14978,Mia Roberts,United Kingdom,2011-01-13,1,12,15.0,Bronze,0.0
+14984,Ethan Wilson,United Kingdom,2011-11-20,1,1,8.25,Bronze,0.0
+14985,Ethan Davies,United Kingdom,2010-12-16,1,1,2.95,Bronze,0.0
+14995,Amelia Davies,United Kingdom,2011-11-01,1,1,4.95,Bronze,0.0
+15000,Liam Smith,United Kingdom,2011-10-23,1,38,39.1,Bronze,0.0
+15002,Liam Brown,United Kingdom,2011-08-16,1,4,5.8,Bronze,0.0
+15004,Liam Wilson,United Kingdom,2011-07-15,1,6,7.5,Bronze,0.0
+15005,Liam Davies,United Kingdom,2011-10-26,9,39,52.61,Platinum,0.15
+15009,Liam Walker,United Kingdom,2011-11-14,2,24,22.02,Silver,0.05
+15010,Emma Smith,United Kingdom,2011-11-04,1,12,10.2,Bronze,0.0
+15014,Emma Wilson,United Kingdom,2011-10-27,1,3,4.35,Bronze,0.0
+15021,Noah Johnson,United Kingdom,2010-12-08,5,11,31.65,Gold,0.1
+15023,Noah Taylor,United Kingdom,2011-01-18,1,4,17.35,Bronze,0.0
+15034,Olivia Wilson,United Kingdom,2011-01-05,4,25,37.33,Gold,0.1
+15036,Olivia Evans,United Kingdom,2011-09-28,1,2,4.16,Bronze,0.0
+15038,Olivia Roberts,United Kingdom,2011-10-02,2,13,14.63,Silver,0.05
+15039,Olivia Walker,United Kingdom,2011-10-05,10,111,267.27,Platinum,0.15
+15044,Oliver Wilson,United Kingdom,2011-10-04,3,31,58.0,Silver,0.05
+15046,Oliver Evans,United Kingdom,2011-11-30,3,121,94.87,Silver,0.05
+15048,Oliver Roberts,United Kingdom,2010-12-06,1,5,14.75,Bronze,0.0
+15051,Sophia Johnson,United Kingdom,2011-11-16,1,1,4.15,Bronze,0.0
+15053,Sophia Taylor,United Kingdom,2011-12-05,2,13,10.99,Silver,0.05
+15054,Sophia Wilson,United Kingdom,2011-10-30,1,2,2.9,Bronze,0.0
+15058,Sophia Roberts,United Kingdom,2011-01-31,2,8,22.8,Silver,0.05
+15059,Sophia Walker,United Kingdom,2011-01-09,2,16,31.8,Silver,0.05
+15060,Lucas Smith,United Kingdom,2011-11-30,1,3,2.49,Bronze,0.0
+15061,Lucas Johnson,United Kingdom,2011-01-18,7,359,440.28,Platinum,0.15
+15062,Lucas Brown,United Kingdom,2010-12-15,1,24,10.08,Bronze,0.0
+15067,Lucas Thomas,United Kingdom,2011-03-02,1,2,39.9,Bronze,0.0
+15076,Mia Evans,United Kingdom,2011-06-20,1,24,30.0,Bronze,0.0
+15078,Mia Roberts,United Kingdom,2011-10-14,5,62,120.1,Gold,0.1
+15081,Ethan Johnson,United Kingdom,2011-05-15,1,12,9.96,Bronze,0.0
+15088,Ethan Roberts,United Kingdom,2011-10-03,1,4,19.8,Bronze,0.0
+15095,Amelia Davies,United Kingdom,2011-07-27,1,24,30.0,Bronze,0.0
+15104,Liam Wilson,United Kingdom,2011-03-02,1,2,25.5,Bronze,0.0
+15106,Liam Evans,United Kingdom,2011-03-15,2,12,33.0,Silver,0.05
+15113,Emma Taylor,United Kingdom,2011-10-16,1,12,15.0,Bronze,0.0
+15117,Emma Thomas,United Kingdom,2011-10-20,2,11,33.0,Silver,0.05
+15121,Noah Johnson,United Kingdom,2011-02-24,1,12,15.0,Bronze,0.0
+15122,Noah Brown,United Kingdom,2011-02-15,1,2,19.9,Bronze,0.0
+15125,Noah Davies,United Kingdom,2011-03-14,1,144,242.4,Bronze,0.0
+15134,Olivia Wilson,United Kingdom,2011-08-04,2,20,27.48,Silver,0.05
+15136,Olivia Evans,United Kingdom,2011-09-04,1,24,55.2,Bronze,0.0
+15144,Oliver Wilson,United Kingdom,2011-12-01,1,10,20.8,Bronze,0.0
+15145,Oliver Davies,United Kingdom,2011-10-27,1,10,8.2,Bronze,0.0
+15146,Oliver Evans,United Kingdom,2011-02-21,2,18,17.64,Silver,0.05
+15150,Sophia Smith,United Kingdom,2011-11-22,3,42,60.3,Silver,0.05
+15152,Sophia Brown,United Kingdom,2011-10-10,2,14,27.7,Silver,0.05
+15156,Sophia Evans,United Kingdom,2011-12-05,1,12,19.8,Bronze,0.0
+15157,Sophia Thomas,United Kingdom,2010-12-16,1,24,20.4,Bronze,0.0
+15159,Sophia Walker,United Kingdom,2011-10-03,6,86,165.58,Platinum,0.15
+15163,Lucas Taylor,United Kingdom,2011-11-21,1,1,2.08,Bronze,0.0
+15164,Lucas Wilson,United Kingdom,2011-05-15,1,3,4.95,Bronze,0.0
+15187,Ethan Thomas,United Kingdom,2011-07-14,2,36,40.8,Silver,0.05
+15189,Ethan Walker,United Kingdom,2011-06-03,3,110,128.42,Silver,0.05
+15193,Amelia Taylor,United Kingdom,2011-10-10,1,2,19.9,Bronze,0.0
+15194,Amelia Wilson,United Kingdom,2011-08-05,2,60,30.36,Silver,0.05
+15203,Liam Taylor,United Kingdom,2011-09-21,1,5,10.5,Bronze,0.0
+15214,Emma Wilson,United Kingdom,2011-11-29,3,40,37.0,Silver,0.05
+15218,Emma Roberts,United Kingdom,2011-07-25,2,106,102.4,Silver,0.05
+15228,Noah Roberts,United Kingdom,2011-06-23,1,12,19.8,Bronze,0.0
+15232,Olivia Brown,United Kingdom,2011-07-22,2,54,55.5,Silver,0.05
+15235,Olivia Davies,United Kingdom,2011-02-03,1,12,5.04,Bronze,0.0
+15236,Olivia Evans,United Kingdom,2011-02-14,1,25,10.5,Bronze,0.0
+15237,Olivia Thomas,United Kingdom,2011-04-26,2,37,15.54,Silver,0.05
+15239,Olivia Walker,United Kingdom,2011-11-29,1,12,15.0,Bronze,0.0
+15240,Oliver Smith,United Kingdom,2011-06-01,1,6,17.7,Bronze,0.0
+15245,Oliver Davies,United Kingdom,2011-03-23,1,22,36.9,Bronze,0.0
+15246,Oliver Evans,United Kingdom,2011-04-15,1,10,16.5,Bronze,0.0
+15247,Oliver Thomas,United Kingdom,2011-08-09,1,32,81.6,Bronze,0.0
+15249,Oliver Walker,United Kingdom,2011-04-15,2,15,32.25,Silver,0.05
+15251,Sophia Johnson,United Kingdom,2011-04-12,1,12,91.8,Bronze,0.0
+15253,Sophia Taylor,United Kingdom,2011-09-12,1,16,26.8,Bronze,0.0
+15258,Sophia Roberts,United Kingdom,2011-06-24,1,4,19.8,Bronze,0.0
+15260,Lucas Smith,United Kingdom,2011-06-06,1,10,16.5,Bronze,0.0
+15265,Lucas Davies,United Kingdom,2011-04-18,1,2,12.7,Bronze,0.0
+15271,Mia Johnson,United Kingdom,2011-01-06,2,13,29.99,Silver,0.05
+15281,Ethan Johnson,United Kingdom,2011-10-12,2,9,44.55,Silver,0.05
+15288,Ethan Roberts,United Kingdom,2011-03-20,1,12,7.8,Bronze,0.0
+15289,Ethan Walker,United Kingdom,2011-07-25,1,12,5.04,Bronze,0.0
+15290,Amelia Smith,United Kingdom,2011-12-05,1,18,37.8,Bronze,0.0
+15296,Amelia Evans,United Kingdom,2011-08-22,1,10,32.7,Bronze,0.0
+15298,Amelia Roberts,United Kingdom,2011-11-17,3,48,34.2,Silver,0.05
+15301,Liam Johnson,United Kingdom,2011-06-05,2,5,34.75,Silver,0.05
+15303,Liam Taylor,United Kingdom,2011-02-22,1,12,23.4,Bronze,0.0
+15306,Liam Evans,United Kingdom,2011-10-06,2,24,50.4,Silver,0.05
+15311,Emma Johnson,United Kingdom,2011-01-10,11,129,158.34,Platinum,0.15
+15319,Emma Walker,United Kingdom,2011-03-01,1,6,17.7,Bronze,0.0
+15321,Noah Johnson,United Kingdom,2011-02-21,1,8,30.0,Bronze,0.0
+15322,Noah Brown,United Kingdom,2011-09-15,1,24,40.56,Bronze,0.0
+15325,Noah Davies,United Kingdom,2011-08-28,1,12,5.04,Bronze,0.0
+15339,Olivia Walker,United Kingdom,2011-10-04,1,20,7.8,Bronze,0.0
+15349,Oliver Walker,United Kingdom,2011-06-05,1,2,2.5,Bronze,0.0
+15351,Sophia Johnson,United Kingdom,2010-12-05,1,5,7.95,Bronze,0.0
+15356,Sophia Evans,United Kingdom,2010-12-14,3,8,9.18,Silver,0.05
+15358,Sophia Roberts,United Kingdom,2011-01-05,3,30,50.7,Silver,0.05
+15365,Lucas Davies,United Kingdom,2011-09-19,2,18,39.9,Silver,0.05
+15366,Lucas Evans,United Kingdom,2011-09-25,1,24,10.08,Bronze,0.0
+15367,Lucas Thomas,United Kingdom,2011-10-13,1,10,20.8,Bronze,0.0
+15372,Mia Brown,United Kingdom,2011-07-25,1,100,145.0,Bronze,0.0
+15373,Mia Taylor,United Kingdom,2011-02-23,1,1,1.25,Bronze,0.0
+15379,Mia Walker,United Kingdom,2010-12-16,1,6,17.7,Bronze,0.0
+15382,Ethan Brown,United Kingdom,2011-09-16,1,4,15.0,Bronze,0.0
+15384,Ethan Wilson,United Kingdom,2010-12-15,1,10,16.5,Bronze,0.0
+15392,Amelia Brown,United Kingdom,2010-12-14,1,24,39.6,Bronze,0.0
+15393,Amelia Taylor,United Kingdom,2011-11-23,1,12,25.2,Bronze,0.0
+15405,Liam Davies,United Kingdom,2011-06-03,1,96,101.76,Bronze,0.0
+15406,Liam Evans,United Kingdom,2011-11-08,1,12,25.2,Bronze,0.0
+15407,Liam Thomas,United Kingdom,2011-02-07,2,12,15.0,Silver,0.05
+15411,Emma Johnson,United Kingdom,2011-09-30,1,10,49.5,Bronze,0.0
+15416,Emma Evans,United Kingdom,2011-03-02,1,4,16.6,Bronze,0.0
+15421,Noah Johnson,United Kingdom,2011-10-12,1,6,22.5,Bronze,0.0
+15426,Noah Evans,United Kingdom,2011-11-20,3,14,52.2,Silver,0.05
+15427,Noah Thomas,United Kingdom,2011-11-06,2,5,12.07,Silver,0.05
+15428,Noah Roberts,United Kingdom,2011-11-24,1,24,6.96,Bronze,0.0
+15429,Noah Walker,United Kingdom,2011-11-13,1,1,1.25,Bronze,0.0
+15435,Olivia Davies,United Kingdom,2011-11-17,1,1,2.55,Bronze,0.0
+15436,Olivia Evans,United Kingdom,2011-11-27,1,1,1.25,Bronze,0.0
+15438,Olivia Roberts,United Kingdom,2011-07-31,1,2,2.5,Bronze,0.0
+15443,Oliver Taylor,United Kingdom,2011-01-23,3,21,45.39,Silver,0.05
+15449,Oliver Walker,United Kingdom,2011-06-07,1,12,15.0,Bronze,0.0
+15450,Sophia Smith,United Kingdom,2011-11-09,1,8,13.52,Bronze,0.0
+15453,Sophia Taylor,United Kingdom,2011-11-04,4,7,20.25,Gold,0.1
+15454,Sophia Wilson,United Kingdom,2010-12-12,1,2,2.5,Bronze,0.0
+15457,Sophia Thomas,United Kingdom,2011-03-22,1,7,13.0,Bronze,0.0
+15471,Mia Johnson,United Kingdom,2011-12-07,1,8,4.72,Bronze,0.0
+15472,Mia Brown,United Kingdom,2011-08-18,1,7,23.73,Bronze,0.0
+15475,Mia Davies,United Kingdom,2011-09-23,1,10,16.5,Bronze,0.0
+15478,Mia Roberts,United Kingdom,2011-10-30,1,2,17.9,Bronze,0.0
+15484,Ethan Wilson,United Kingdom,2011-12-08,1,288,60.48,Bronze,0.0
+15493,Amelia Taylor,United Kingdom,2011-11-07,1,6,9.9,Bronze,0.0
+15498,Amelia Roberts,United Kingdom,2011-01-20,2,30,55.5,Silver,0.05
+15500,Liam Smith,United Kingdom,2011-11-13,2,24,50.4,Silver,0.05
+15502,Liam Brown,United Kingdom,2011-03-09,2,150,94.5,Silver,0.05
+15503,Liam Taylor,United Kingdom,2010-12-12,1,1,1.25,Bronze,0.0
+15505,Liam Davies,United Kingdom,2011-07-07,2,84,85.32,Silver,0.05
+15506,Liam Evans,United Kingdom,2011-11-17,1,6,18.2,Bronze,0.0
+15513,Emma Taylor,United Kingdom,2011-10-30,2,48,180.0,Silver,0.05
+15518,Emma Roberts,United Kingdom,2011-01-25,4,36,53.85,Gold,0.1
+15525,Noah Davies,United Kingdom,2011-12-07,1,5,8.25,Bronze,0.0
+15527,Noah Thomas,United Kingdom,2011-11-21,1,3,3.75,Bronze,0.0
+15528,Noah Roberts,United Kingdom,2011-03-30,1,1,0.85,Bronze,0.0
+15529,Noah Walker,United Kingdom,2011-01-20,5,17,48.85,Gold,0.1
+15531,Olivia Johnson,United Kingdom,2011-11-09,1,1,1.65,Bronze,0.0
+15532,Olivia Brown,United Kingdom,2011-11-14,2,8,32.4,Silver,0.05
+15541,Oliver Johnson,United Kingdom,2011-08-17,1,2,0.84,Bronze,0.0
+15544,Oliver Wilson,United Kingdom,2011-11-30,2,36,27.72,Silver,0.05
+15547,Oliver Thomas,United Kingdom,2011-10-30,5,63,58.13,Gold,0.1
+15549,Oliver Walker,United Kingdom,2011-07-05,1,14,40.46,Bronze,0.0
+15555,Sophia Davies,United Kingdom,2011-11-06,5,55,53.1,Gold,0.1
+15563,Lucas Taylor,United Kingdom,2010-12-16,1,25,13.75,Bronze,0.0
+15572,Mia Brown,United Kingdom,2011-04-05,2,7,16.0,Silver,0.05
+15573,Mia Taylor,United Kingdom,2011-09-15,1,2,19.9,Bronze,0.0
+15578,Mia Roberts,United Kingdom,2011-06-30,1,2,3.3,Bronze,0.0
+15581,Ethan Johnson,United Kingdom,2010-12-08,2,3,7.15,Silver,0.05
+15584,Ethan Wilson,United Kingdom,2011-06-30,1,2,8.5,Bronze,0.0
+15594,Amelia Wilson,United Kingdom,2011-04-19,2,8,42.5,Silver,0.05
+15596,Amelia Evans,United Kingdom,2010-12-09,1,4,23.8,Bronze,0.0
+15599,Amelia Walker,United Kingdom,2011-05-19,1,12,10.2,Bronze,0.0
+15601,Liam Johnson,United Kingdom,2011-01-07,3,24,49.6,Silver,0.05
+15605,Liam Davies,United Kingdom,2010-12-01,1,3,14.85,Bronze,0.0
+15608,Liam Roberts,United Kingdom,2011-08-11,1,12,10.2,Bronze,0.0
+15615,Emma Davies,United Kingdom,2010-12-15,4,120,152.88,Gold,0.1
+15620,Noah Smith,United Kingdom,2011-10-14,2,36,20.04,Silver,0.05
+15622,Noah Brown,United Kingdom,2011-03-02,3,32,60.84,Silver,0.05
+15623,Noah Taylor,United Kingdom,2011-07-21,1,8,15.6,Bronze,0.0
+15625,Noah Davies,United Kingdom,2011-08-28,1,36,23.4,Bronze,0.0
+15628,Noah Roberts,United Kingdom,2010-12-08,1,24,20.4,Bronze,0.0
+15632,Olivia Brown,United Kingdom,2011-03-10,3,43,42.0,Silver,0.05
+15639,Olivia Walker,United Kingdom,2011-07-28,1,4,34.0,Bronze,0.0
+15640,Oliver Smith,United Kingdom,2011-11-03,1,16,54.24,Bronze,0.0
+15641,Oliver Johnson,United Kingdom,2011-03-24,1,12,17.88,Bronze,0.0
+15645,Oliver Davies,United Kingdom,2011-11-21,1,1,0.42,Bronze,0.0
+15651,Sophia Johnson,United Kingdom,2011-03-24,1,6,15.3,Bronze,0.0
+15652,Sophia Brown,United Kingdom,2011-09-09,1,2,19.9,Bronze,0.0
+15660,Lucas Smith,United Kingdom,2010-12-09,1,12,45.0,Bronze,0.0
+15665,Lucas Davies,United Kingdom,2011-04-10,2,26,35.1,Silver,0.05
+15673,Mia Taylor,United Kingdom,2011-01-16,1,6,8.94,Bronze,0.0
+15676,Mia Evans,United Kingdom,2011-11-04,1,12,25.2,Bronze,0.0
+15677,Mia Thomas,United Kingdom,2011-10-21,1,12,30.6,Bronze,0.0
+15679,Mia Walker,United Kingdom,2011-11-09,1,4,5.0,Bronze,0.0
+15687,Ethan Thomas,United Kingdom,2011-01-13,4,38,86.3,Gold,0.1
+15694,Amelia Wilson,United Kingdom,2011-01-13,1,12,19.8,Bronze,0.0
+15696,Amelia Evans,United Kingdom,2011-03-06,1,3,8.85,Bronze,0.0
+15701,Liam Johnson,United Kingdom,2011-08-21,1,4,6.6,Bronze,0.0
+15706,Liam Evans,United Kingdom,2011-09-25,1,8,18.0,Bronze,0.0
+15707,Liam Thomas,United Kingdom,2011-10-27,3,11,8.99,Silver,0.05
+15708,Liam Roberts,United Kingdom,2011-10-30,2,13,46.25,Silver,0.05
+15716,Emma Evans,United Kingdom,2010-12-05,1,11,32.45,Bronze,0.0
+15719,Emma Walker,United Kingdom,2011-11-07,6,43,58.76,Platinum,0.15
+15720,Noah Smith,United Kingdom,2011-11-15,1,1,0.85,Bronze,0.0
+15722,Noah Brown,United Kingdom,2011-06-05,2,9,13.05,Silver,0.05
+15723,Noah Taylor,United Kingdom,2010-12-10,1,1,1.65,Bronze,0.0
+15725,Noah Davies,United Kingdom,2011-11-24,1,2,9.9,Bronze,0.0
+15727,Noah Thomas,United Kingdom,2011-08-24,1,6,17.34,Bronze,0.0
+15738,Olivia Roberts,United Kingdom,2011-01-31,4,53,129.85,Gold,0.1
+15743,Oliver Taylor,United Kingdom,2011-11-23,1,4,19.8,Bronze,0.0
+15750,Sophia Smith,United Kingdom,2011-03-01,3,53,45.5,Silver,0.05
+15752,Sophia Brown,United Kingdom,2011-08-16,2,9,10.85,Silver,0.05
+15756,Sophia Evans,United Kingdom,2011-10-09,2,2,4.64,Silver,0.05
+15757,Sophia Thomas,United Kingdom,2011-05-06,1,12,5.04,Bronze,0.0
+15764,Lucas Wilson,United Kingdom,2011-06-08,2,22,46.0,Silver,0.05
+15782,Ethan Brown,United Kingdom,2011-09-11,1,30,62.4,Bronze,0.0
+15787,Ethan Thomas,United Kingdom,2011-11-13,1,3,1.65,Bronze,0.0
+15791,Amelia Johnson,United Kingdom,2011-10-27,2,10,47.1,Silver,0.05
+15793,Amelia Taylor,United Kingdom,2011-11-25,1,32,81.6,Bronze,0.0
+15796,Amelia Evans,United Kingdom,2011-06-05,2,36,55.2,Silver,0.05
+15797,Amelia Thomas,United Kingdom,2011-02-08,1,96,244.8,Bronze,0.0
+15799,Amelia Walker,United Kingdom,2011-09-25,1,2,8.3,Bronze,0.0
+15800,Liam Smith,United Kingdom,2011-08-24,1,3,18.4,Bronze,0.0
+15804,Liam Wilson,United Kingdom,2011-05-25,3,20,59.8,Silver,0.05
+15805,Liam Davies,United Kingdom,2011-06-17,2,38,53.8,Silver,0.05
+15808,Liam Roberts,United Kingdom,2010-12-05,1,2,7.5,Bronze,0.0
+15810,Emma Smith,United Kingdom,2011-04-21,3,23,19.29,Silver,0.05
+15811,Emma Johnson,United Kingdom,2011-08-26,1,4,15.0,Bronze,0.0
+15812,Emma Brown,United Kingdom,2011-06-03,1,1,35.95,Bronze,0.0
+15813,Emma Taylor,United Kingdom,2011-05-16,1,24,90.0,Bronze,0.0
+15815,Emma Davies,United Kingdom,2011-10-07,1,36,15.12,Bronze,0.0
+15819,Emma Walker,United Kingdom,2011-05-24,2,18,39.62,Silver,0.05
+15825,Noah Davies,United Kingdom,2011-06-20,1,2,250.0,Bronze,0.0
+15830,Olivia Smith,United Kingdom,2011-11-02,1,24,10.08,Bronze,0.0
+15832,Olivia Brown,United Kingdom,2011-03-30,1,10,12.5,Bronze,0.0
+15835,Olivia Davies,United Kingdom,2011-07-25,1,10,20.8,Bronze,0.0
+15837,Olivia Thomas,United Kingdom,2011-10-06,1,6,17.7,Bronze,0.0
+15838,Olivia Roberts,United Kingdom,2011-08-10,2,192,316.8,Silver,0.05
+15840,Oliver Smith,United Kingdom,2011-06-20,1,24,20.4,Bronze,0.0
+15845,Oliver Davies,United Kingdom,2011-02-25,2,18,69.9,Silver,0.05
+15847,Oliver Thomas,United Kingdom,2011-02-24,1,4,15.0,Bronze,0.0
+15850,Sophia Smith,United Kingdom,2011-11-20,1,2,4.16,Bronze,0.0
+15855,Sophia Davies,United Kingdom,2011-04-13,1,6,13.5,Bronze,0.0
+15856,Sophia Evans,United Kingdom,2011-04-01,4,78,53.0,Gold,0.1
+15858,Sophia Roberts,United Kingdom,2011-11-24,1,1,4.95,Bronze,0.0
+15860,Lucas Smith,United Kingdom,2011-04-01,1,6,2.34,Bronze,0.0
+15861,Lucas Johnson,United Kingdom,2011-11-13,1,6,3.3,Bronze,0.0
+15862,Lucas Brown,United Kingdom,2011-08-19,1,48,31.2,Bronze,0.0
+15867,Lucas Thomas,United Kingdom,2010-12-20,4,16,47.88,Gold,0.1
+15870,Mia Smith,United Kingdom,2011-11-07,1,2,1.7,Bronze,0.0
+15881,Ethan Johnson,United Kingdom,2011-01-31,1,2,1.9,Bronze,0.0
+15882,Ethan Brown,United Kingdom,2010-12-06,1,4,19.8,Bronze,0.0
+15889,Ethan Walker,United Kingdom,2010-12-05,1,1,2.55,Bronze,0.0
+15891,Amelia Johnson,United Kingdom,2011-04-27,1,5,4.25,Bronze,0.0
+15900,Liam Smith,United Kingdom,2011-11-16,1,2,0.78,Bronze,0.0
+15906,Liam Evans,United Kingdom,2011-03-29,1,8,23.6,Bronze,0.0
+15907,Liam Thomas,United Kingdom,2011-05-13,1,3,2.83,Bronze,0.0
+15909,Liam Walker,United Kingdom,2011-06-19,1,12,19.8,Bronze,0.0
+15910,Emma Smith,United Kingdom,2011-01-27,2,9,8.45,Silver,0.05
+15916,Emma Evans,United Kingdom,2011-11-23,2,4,14.7,Silver,0.05
+15923,Noah Taylor,United Kingdom,2010-12-02,1,1,1.95,Bronze,0.0
+15932,Olivia Brown,United Kingdom,2011-12-05,2,48,29.04,Silver,0.05
+15933,Olivia Taylor,United Kingdom,2011-09-29,1,6,25.5,Bronze,0.0
+15939,Olivia Walker,United Kingdom,2011-04-26,1,48,45.6,Bronze,0.0
+15952,Sophia Brown,United Kingdom,2011-11-06,1,3,6.24,Bronze,0.0
+15955,Sophia Davies,United Kingdom,2011-09-29,1,10,16.5,Bronze,0.0
+15974,Mia Wilson,United Kingdom,2011-10-31,3,28,81.56,Silver,0.05
+15980,Ethan Smith,United Kingdom,2011-09-12,1,12,64.68,Bronze,0.0
+15984,Ethan Wilson,United Kingdom,2011-12-05,3,6,4.62,Silver,0.05
+15987,Ethan Thomas,United Kingdom,2011-05-04,1,24,9.36,Bronze,0.0
+15993,Amelia Taylor,United Kingdom,2011-10-26,3,9,32.9,Silver,0.05
+15996,Amelia Evans,United Kingdom,2010-12-08,1,2,15.9,Bronze,0.0
+15998,Amelia Roberts,United Kingdom,2010-12-12,3,14,48.75,Silver,0.05
+16005,Liam Davies,United Kingdom,2011-11-27,1,2,0.78,Bronze,0.0
+16007,Liam Thomas,United Kingdom,2011-10-02,3,19,30.8,Silver,0.05
+16009,Liam Walker,United Kingdom,2011-07-03,1,2,5.9,Bronze,0.0
+16010,Emma Smith,United Kingdom,2011-04-03,2,6,6.4,Silver,0.05
+16011,Emma Johnson,United Kingdom,2011-08-12,1,6,9.9,Bronze,0.0
+16012,Emma Brown,United Kingdom,2011-11-04,3,30,150.1,Silver,0.05
+16016,Emma Evans,United Kingdom,2010-12-08,3,7,35.85,Silver,0.05
+16019,Emma Walker,United Kingdom,2011-10-18,1,4,19.8,Bronze,0.0
+16023,Noah Taylor,United Kingdom,2011-10-24,1,3,1.95,Bronze,0.0
+16027,Noah Thomas,United Kingdom,2011-02-28,1,144,79.2,Bronze,0.0
+16029,Noah Walker,United Kingdom,2011-10-26,2,127,210.82,Silver,0.05
+16031,Olivia Johnson,United Kingdom,2011-04-06,1,7,10.45,Bronze,0.0
+16033,Olivia Taylor,United Kingdom,2011-11-06,5,27,104.5,Gold,0.1
+16038,Olivia Roberts,United Kingdom,2011-05-22,1,3,13.95,Bronze,0.0
+16045,Oliver Davies,United Kingdom,2011-02-22,1,6,17.7,Bronze,0.0
+16049,Oliver Walker,United Kingdom,2011-10-28,2,7,15.5,Silver,0.05
+16053,Sophia Taylor,United Kingdom,2011-08-09,1,240,100.8,Bronze,0.0
+16054,Sophia Wilson,United Kingdom,2011-07-17,1,1,7.95,Bronze,0.0
+16057,Sophia Thomas,United Kingdom,2011-05-12,1,12,17.4,Bronze,0.0
+16063,Lucas Taylor,United Kingdom,2011-03-24,1,6,17.7,Bronze,0.0
+16071,Mia Johnson,United Kingdom,2011-10-26,1,12,5.04,Bronze,0.0
+16085,Ethan Davies,United Kingdom,2011-09-21,1,2,12.5,Bronze,0.0
+16093,Amelia Taylor,United Kingdom,2011-08-25,1,20,17.0,Bronze,0.0
+16102,Liam Brown,United Kingdom,2011-09-02,1,24,34.8,Bronze,0.0
+16104,Liam Wilson,United Kingdom,2011-10-09,1,4,8.4,Bronze,0.0
+16107,Liam Thomas,United Kingdom,2011-06-09,1,12,59.4,Bronze,0.0
+16110,Emma Smith,United Kingdom,2011-10-25,2,4,3.38,Silver,0.05
+16115,Emma Davies,United Kingdom,2011-05-11,3,18,24.96,Silver,0.05
+16117,Emma Thomas,United Kingdom,2011-06-03,1,18,22.5,Bronze,0.0
+16121,Noah Johnson,United Kingdom,2011-10-13,2,12,18.3,Silver,0.05
+16124,Noah Wilson,United Kingdom,2011-01-26,1,2,11.9,Bronze,0.0
+16127,Noah Thomas,United Kingdom,2011-10-31,1,18,42.3,Bronze,0.0
+16133,Olivia Taylor,United Kingdom,2011-11-11,4,40,175.68,Gold,0.1
+16139,Olivia Walker,United Kingdom,2011-11-21,1,6,29.7,Bronze,0.0
+16140,Oliver Smith,United Kingdom,2011-10-05,1,14,34.4,Bronze,0.0
+16143,Oliver Taylor,United Kingdom,2010-12-05,2,24,37.0,Silver,0.05
+16145,Oliver Davies,United Kingdom,2011-12-01,5,52,73.6,Gold,0.1
+16146,Oliver Evans,United Kingdom,2011-04-21,1,6,17.7,Bronze,0.0
+16149,Oliver Walker,United Kingdom,2011-12-05,1,12,15.0,Bronze,0.0
+16153,Sophia Taylor,United Kingdom,2011-10-21,1,12,25.2,Bronze,0.0
+16161,Lucas Johnson,United Kingdom,2011-10-11,4,25,61.95,Gold,0.1
+16169,Lucas Walker,United Kingdom,2011-12-01,1,10,20.8,Bronze,0.0
+16170,Mia Smith,United Kingdom,2011-10-20,2,74,47.24,Silver,0.05
+16173,Mia Taylor,United Kingdom,2011-11-24,1,10,12.5,Bronze,0.0
+16174,Mia Wilson,United Kingdom,2011-07-11,1,3,14.85,Bronze,0.0
+16179,Mia Walker,United Kingdom,2011-10-10,1,24,9.36,Bronze,0.0
+16180,Ethan Smith,United Kingdom,2011-08-31,1,30,49.5,Bronze,0.0
+16184,Ethan Wilson,United Kingdom,2011-05-12,1,8,13.52,Bronze,0.0
+16185,Ethan Davies,United Kingdom,2011-11-23,1,12,23.4,Bronze,0.0
+16191,Amelia Johnson,United Kingdom,2011-01-07,2,72,192.6,Silver,0.05
+16200,Liam Smith,United Kingdom,2011-12-05,1,1,0.29,Bronze,0.0
+16201,Liam Johnson,United Kingdom,2011-12-06,1,12,19.8,Bronze,0.0
+16205,Liam Davies,United Kingdom,2011-10-03,1,12,10.2,Bronze,0.0
+16207,Liam Thomas,United Kingdom,2011-11-14,1,2,1.9,Bronze,0.0
+16208,Liam Roberts,United Kingdom,2011-10-26,1,2,4.2,Bronze,0.0
+16211,Emma Johnson,United Kingdom,2011-09-12,1,4,15.0,Bronze,0.0
+16212,Emma Brown,United Kingdom,2011-03-01,1,5,14.75,Bronze,0.0
+16214,Emma Wilson,United Kingdom,2011-03-15,1,4,15.8,Bronze,0.0
+16221,Noah Johnson,United Kingdom,2011-11-03,1,15,14.31,Bronze,0.0
+16222,Noah Brown,United Kingdom,2011-01-25,1,5,5.85,Bronze,0.0
+16224,Noah Wilson,United Kingdom,2011-10-13,3,25,34.99,Silver,0.05
+16236,Olivia Evans,United Kingdom,2011-09-22,1,12,9.96,Bronze,0.0
+16240,Oliver Smith,United Kingdom,2011-11-15,1,8,10.0,Bronze,0.0
+16241,Oliver Johnson,United Kingdom,2011-01-04,6,12,22.67,Platinum,0.15
+16242,Oliver Brown,United Kingdom,2011-12-01,1,5,10.5,Bronze,0.0
+16245,Oliver Davies,United Kingdom,2011-03-28,1,4,15.0,Bronze,0.0
+16249,Oliver Walker,United Kingdom,2011-10-18,1,12,15.0,Bronze,0.0
+16255,Sophia Davies,United Kingdom,2011-02-07,2,17,14.85,Silver,0.05
+16258,Sophia Roberts,United Kingdom,2011-07-26,1,10,20.8,Bronze,0.0
+16261,Lucas Johnson,United Kingdom,2011-04-07,2,4,20.4,Silver,0.05
+16265,Lucas Davies,United Kingdom,2011-02-08,1,4,17.0,Bronze,0.0
+16266,Lucas Evans,United Kingdom,2011-05-17,1,24,20.4,Bronze,0.0
+16270,Mia Smith,United Kingdom,2010-12-21,1,12,10.2,Bronze,0.0
+16283,Ethan Taylor,United Kingdom,2011-10-02,2,54,27.92,Silver,0.05
+16305,Liam Davies,United Kingdom,2011-07-24,1,10,20.8,Bronze,0.0
+16311,Emma Johnson,United Kingdom,2011-11-22,1,12,5.04,Bronze,0.0
+16315,Emma Davies,United Kingdom,2011-01-13,1,2,13.5,Bronze,0.0
+16317,Emma Thomas,United Kingdom,2011-02-15,1,25,10.5,Bronze,0.0
+16321,Noah Johnson,Australia,2011-02-07,1,3,14.85,Bronze,0.0
+16324,Noah Wilson,United Kingdom,2011-06-15,1,6,5.1,Bronze,0.0
+16325,Noah Davies,United Kingdom,2011-07-07,1,6,17.7,Bronze,0.0
+16326,Noah Evans,United Kingdom,2011-12-04,1,7,27.0,Bronze,0.0
+16327,Noah Thomas,United Kingdom,2011-11-25,3,33,44.85,Silver,0.05
+16332,Olivia Brown,United Kingdom,2011-08-01,1,6,15.3,Bronze,0.0
+16339,Olivia Walker,United Kingdom,2011-02-28,1,1,7.95,Bronze,0.0
+16340,Oliver Smith,United Kingdom,2011-08-24,1,1,0.39,Bronze,0.0
+16347,Oliver Thomas,United Kingdom,2011-11-28,1,35,41.41,Bronze,0.0
+16350,Sophia Smith,United Kingdom,2011-10-06,1,48,13.92,Bronze,0.0
+16353,Sophia Taylor,United Kingdom,2011-09-09,1,12,45.0,Bronze,0.0
+16357,Sophia Thomas,United Kingdom,2011-06-30,1,8,39.6,Bronze,0.0
+16360,Lucas Smith,United Kingdom,2011-10-04,4,8,20.54,Gold,0.1
+16361,Lucas Johnson,United Kingdom,2011-11-30,1,1,1.45,Bronze,0.0
+16362,Lucas Brown,United Kingdom,2011-09-09,1,2,3.3,Bronze,0.0
+16364,Lucas Wilson,United Kingdom,2011-11-28,2,22,36.1,Silver,0.05
+16365,Lucas Davies,United Kingdom,2011-07-12,1,1,1.25,Bronze,0.0
+16366,Lucas Evans,United Kingdom,2011-11-21,1,29,27.1,Bronze,0.0
+16368,Lucas Roberts,United Kingdom,2011-12-07,1,1,0.39,Bronze,0.0
+16370,Mia Smith,United Kingdom,2011-06-10,2,15,26.9,Silver,0.05
+16374,Mia Wilson,United Kingdom,2011-10-04,1,1,0.65,Bronze,0.0
+16376,Mia Evans,United Kingdom,2011-11-22,1,16,14.0,Bronze,0.0
+16377,Mia Thomas,United Kingdom,2011-03-17,1,600,390.0,Bronze,0.0
+16383,Ethan Taylor,United Kingdom,2011-03-16,1,1,2.55,Bronze,0.0
+16386,Ethan Evans,United Kingdom,2011-11-11,1,1,5.95,Bronze,0.0
+16393,Amelia Taylor,United Kingdom,2011-11-28,5,28,36.68,Gold,0.1
+16395,Amelia Davies,United Kingdom,2011-01-13,5,23,43.8,Gold,0.1
+16398,Amelia Roberts,United Kingdom,2011-03-31,1,2,15.9,Bronze,0.0
+16400,Liam Smith,United Kingdom,2011-09-06,1,21,16.74,Bronze,0.0
+16401,Liam Johnson,United Kingdom,2011-11-25,2,108,78.64,Silver,0.05
+16404,Liam Wilson,United Kingdom,2011-09-30,1,2,25.0,Bronze,0.0
+16407,Liam Thomas,United Kingdom,2011-07-24,2,8,15.8,Silver,0.05
+16409,Liam Walker,United Kingdom,2011-01-26,1,8,13.52,Bronze,0.0
+16422,Noah Brown,United Kingdom,2011-01-26,7,422,628.14,Platinum,0.15
+16426,Noah Evans,United Kingdom,2011-11-04,2,60,23.4,Silver,0.05
+16431,Olivia Johnson,United Kingdom,2011-02-15,1,3,4.6,Bronze,0.0
+16432,Olivia Brown,United Kingdom,2011-10-06,1,12,30.6,Bronze,0.0
+16438,Olivia Roberts,United Kingdom,2011-11-13,1,1,2.95,Bronze,0.0
+16440,Oliver Smith,United Kingdom,2011-12-02,1,6,7.5,Bronze,0.0
+16442,Oliver Brown,United Kingdom,2011-12-08,2,2,4.4,Silver,0.05
+16445,Oliver Davies,United Kingdom,2011-11-06,1,2,2.0,Bronze,0.0
+16455,Sophia Davies,United Kingdom,2011-10-07,2,12,22.38,Silver,0.05
+16456,Sophia Evans,United Kingdom,2011-02-06,1,5,6.25,Bronze,0.0
+16460,Lucas Smith,United Kingdom,2011-09-28,1,2,3.34,Bronze,0.0
+16463,Lucas Taylor,United Kingdom,2011-10-17,3,46,84.3,Silver,0.05
+16464,Lucas Wilson,United Kingdom,2011-11-20,2,11,7.49,Silver,0.05
+16466,Lucas Evans,United Kingdom,2011-10-16,4,43,53.95,Gold,0.1
+16469,Lucas Walker,United Kingdom,2011-11-16,1,2,5.0,Bronze,0.0
+16474,Mia Wilson,United Kingdom,2011-10-20,3,12,39.64,Silver,0.05
+16477,Mia Thomas,United Kingdom,2011-03-10,1,10,16.5,Bronze,0.0
+16480,Ethan Smith,United Kingdom,2011-09-25,1,6,10.8,Bronze,0.0
+16484,Ethan Wilson,United Kingdom,2011-06-19,1,10,16.5,Bronze,0.0
+16493,Amelia Taylor,United Kingdom,2011-01-14,2,52,65.52,Silver,0.05
+16497,Amelia Thomas,United Kingdom,2011-05-20,1,12,17.4,Bronze,0.0
+16503,Liam Taylor,United Kingdom,2011-05-09,1,6,17.7,Bronze,0.0
+16504,Liam Wilson,United Kingdom,2011-11-14,1,2,2.94,Bronze,0.0
+16511,Emma Johnson,United Kingdom,2011-07-18,1,2,2.5,Bronze,0.0
+16520,Noah Smith,United Kingdom,2010-12-09,3,18,21.6,Silver,0.05
+16523,Noah Taylor,United Kingdom,2011-11-07,3,53,117.95,Silver,0.05
+16525,Noah Davies,United Kingdom,2010-12-08,1,96,61.44,Bronze,0.0
+16533,Olivia Taylor,United Kingdom,2011-10-02,1,1,2.95,Bronze,0.0
+16536,Olivia Evans,United Kingdom,2011-08-21,1,2,17.9,Bronze,0.0
+16542,Oliver Brown,United Kingdom,2011-10-17,1,8,19.92,Bronze,0.0
+16549,Oliver Walker,United Kingdom,2011-11-21,3,10,16.32,Silver,0.05
+16550,Sophia Smith,United Kingdom,2010-12-06,2,7,18.04,Silver,0.05
+16553,Sophia Taylor,United Kingdom,2011-04-21,1,72,90.0,Bronze,0.0
+16557,Sophia Thomas,United Kingdom,2011-07-25,1,2,25.0,Bronze,0.0
+16558,Sophia Roberts,United Kingdom,2011-10-21,3,29,37.95,Silver,0.05
+16592,Amelia Brown,United Kingdom,2011-11-27,4,73,45.54,Gold,0.1
+16595,Amelia Davies,United Kingdom,2011-10-09,1,2,0.76,Bronze,0.0
+16600,Liam Smith,United Kingdom,2011-12-05,1,24,9.36,Bronze,0.0
+16607,Liam Thomas,United Kingdom,2011-11-22,2,33,97.35,Silver,0.05
+16609,Liam Walker,United Kingdom,2011-11-24,2,10,34.7,Silver,0.05
+16616,Emma Evans,United Kingdom,2011-11-24,1,25,10.5,Bronze,0.0
+16618,Emma Roberts,United Kingdom,2011-11-08,1,28,49.8,Bronze,0.0
+16626,Noah Evans,United Kingdom,2011-10-30,3,10,47.7,Silver,0.05
+16628,Noah Roberts,United Kingdom,2011-11-10,1,12,25.2,Bronze,0.0
+16633,Olivia Taylor,United Kingdom,2011-11-22,1,2,12.5,Bronze,0.0
+16644,Oliver Wilson,United Kingdom,2011-05-11,1,12,19.8,Bronze,0.0
+16655,Sophia Davies,United Kingdom,2011-01-12,3,26,101.9,Silver,0.05
+16657,Sophia Thomas,United Kingdom,2011-11-16,2,17,31.25,Silver,0.05
+16669,Lucas Walker,United Kingdom,2011-11-16,2,17,23.75,Silver,0.05
+16670,Mia Smith,United Kingdom,2011-08-25,1,24,9.36,Bronze,0.0
+16671,Mia Johnson,United Kingdom,2011-11-11,1,144,152.64,Bronze,0.0
+16672,Mia Brown,United Kingdom,2011-09-28,1,30,112.5,Bronze,0.0
+16678,Mia Roberts,United Kingdom,2011-04-03,3,24,42.3,Silver,0.05
+16681,Ethan Johnson,United Kingdom,2011-07-18,1,24,61.2,Bronze,0.0
+16684,Ethan Wilson,United Kingdom,2011-10-05,2,324,793.8,Silver,0.05
+16685,Ethan Davies,United Kingdom,2011-10-09,1,4,3.32,Bronze,0.0
+16688,Ethan Roberts,United Kingdom,2011-10-27,1,12,5.04,Bronze,0.0
+16700,Liam Smith,United Kingdom,2011-04-18,1,4,15.0,Bronze,0.0
+16701,Liam Johnson,United Kingdom,2011-05-18,1,4,15.0,Bronze,0.0
+16705,Liam Davies,United Kingdom,2011-04-12,2,48,120.6,Silver,0.05
+16706,Liam Evans,United Kingdom,2011-08-17,2,11,17.57,Silver,0.05
+16710,Emma Smith,United Kingdom,2010-12-06,2,3,11.15,Silver,0.05
+16712,Emma Brown,United Kingdom,2011-11-21,4,17,41.75,Gold,0.1
+16713,Emma Taylor,United Kingdom,2011-11-21,2,27,11.34,Silver,0.05
+16715,Emma Davies,United Kingdom,2011-09-22,1,48,18.72,Bronze,0.0
+16717,Emma Thomas,United Kingdom,2011-11-16,1,8,33.6,Bronze,0.0
+16718,Emma Roberts,United Kingdom,2010-12-05,1,17,7.14,Bronze,0.0
+16719,Emma Walker,United Kingdom,2010-12-06,1,1,4.25,Bronze,0.0
+16722,Noah Brown,United Kingdom,2011-10-19,2,44,37.56,Silver,0.05
+16723,Noah Taylor,United Kingdom,2011-08-24,1,4,11.8,Bronze,0.0
+16728,Noah Roberts,United Kingdom,2011-10-24,1,2,8.89,Bronze,0.0
+16729,Noah Walker,United Kingdom,2011-04-18,4,14,28.66,Gold,0.1
+16730,Olivia Smith,United Kingdom,2011-10-18,2,18,29.7,Silver,0.05
+16735,Olivia Davies,United Kingdom,2011-01-09,2,24,47.4,Silver,0.05
+16743,Oliver Taylor,United Kingdom,2011-11-10,3,62,100.46,Silver,0.05
+16744,Oliver Wilson,United Kingdom,2011-11-06,3,28,41.64,Silver,0.05
+16746,Oliver Evans,United Kingdom,2011-04-18,3,32,39.5,Silver,0.05
+16753,Sophia Taylor,United Kingdom,2011-10-12,1,1,1.65,Bronze,0.0
+16764,Lucas Wilson,United Kingdom,2011-11-18,5,8,13.91,Gold,0.1
+16769,Lucas Walker,United Kingdom,2011-03-24,1,1,2.95,Bronze,0.0
+16770,Mia Smith,United Kingdom,2011-01-30,1,1,2.1,Bronze,0.0
+16771,Mia Johnson,United Kingdom,2011-02-02,1,4,11.8,Bronze,0.0
+16775,Mia Davies,United Kingdom,2011-01-13,2,3,8.05,Silver,0.05
+16776,Mia Evans,United Kingdom,2011-10-10,1,12,15.0,Bronze,0.0
+16777,Mia Thomas,United Kingdom,2011-03-27,1,1,2.55,Bronze,0.0
+16779,Mia Walker,United Kingdom,2011-11-14,1,12,19.8,Bronze,0.0
+16782,Ethan Brown,United Kingdom,2010-12-15,1,1,2.95,Bronze,0.0
+16788,Ethan Roberts,United Kingdom,2011-08-08,1,1,2.08,Bronze,0.0
+16790,Amelia Smith,United Kingdom,2011-11-02,3,34,48.9,Silver,0.05
+16791,Amelia Johnson,United Kingdom,2011-01-11,2,4,4.6,Silver,0.05
+16794,Amelia Wilson,United Kingdom,2011-10-23,2,5,5.43,Silver,0.05
+16795,Amelia Davies,United Kingdom,2010-12-09,1,2,7.5,Bronze,0.0
+16800,Liam Smith,United Kingdom,2011-11-28,1,2,19.9,Bronze,0.0
+16801,Liam Johnson,United Kingdom,2011-03-11,1,2,17.0,Bronze,0.0
+16807,Liam Thomas,United Kingdom,2011-05-08,1,12,10.2,Bronze,0.0
+16809,Liam Walker,United Kingdom,2011-11-16,3,10,13.8,Silver,0.05
+16813,Emma Taylor,United Kingdom,2011-10-20,2,7,14.64,Silver,0.05
+16814,Emma Wilson,United Kingdom,2011-01-27,4,22,111.2,Gold,0.1
+16818,Emma Roberts,United Kingdom,2011-09-29,1,12,9.96,Bronze,0.0
+16823,Noah Taylor,United Kingdom,2011-04-26,1,4,39.8,Bronze,0.0
+16837,Olivia Thomas,United Kingdom,2011-04-08,1,48,18.72,Bronze,0.0
+16839,Olivia Walker,United Kingdom,2011-11-02,2,120,178.32,Silver,0.05
+16841,Oliver Johnson,United Kingdom,2011-06-22,1,6,17.7,Bronze,0.0
+16842,Oliver Brown,United Kingdom,2011-02-10,1,2,19.9,Bronze,0.0
+16843,Oliver Taylor,United Kingdom,2011-02-22,3,86,140.9,Silver,0.05
+16847,Oliver Thomas,United Kingdom,2011-10-27,1,6,12.6,Bronze,0.0
+16852,Sophia Brown,United Kingdom,2011-06-16,1,2,17.0,Bronze,0.0
+16859,Sophia Walker,United Kingdom,2011-07-18,1,48,17.76,Bronze,0.0
+16869,Lucas Walker,United Kingdom,2011-10-19,1,1,1.65,Bronze,0.0
+16872,Mia Brown,United Kingdom,2011-08-26,1,72,76.32,Bronze,0.0
+16873,Mia Taylor,United Kingdom,2011-10-09,3,22,43.7,Silver,0.05
+16877,Mia Thomas,United Kingdom,2011-10-30,1,2,4.2,Bronze,0.0
+16880,Ethan Smith,United Kingdom,2011-06-03,1,4,10.2,Bronze,0.0
+16883,Ethan Taylor,United Kingdom,2010-12-03,1,5,6.25,Bronze,0.0
+16884,Ethan Wilson,United Kingdom,2011-11-02,1,1,0.95,Bronze,0.0
+16891,Amelia Johnson,United Kingdom,2011-11-03,2,4,10.05,Silver,0.05
+16893,Amelia Taylor,United Kingdom,2010-12-08,1,1,4.25,Bronze,0.0
+16895,Amelia Davies,United Kingdom,2011-10-06,1,1,8.25,Bronze,0.0
+16899,Amelia Walker,United Kingdom,2010-12-14,2,10,10.5,Silver,0.05
+16904,Liam Wilson,United Kingdom,2011-11-10,3,37,40.83,Silver,0.05
+16906,Liam Evans,United Kingdom,2011-06-06,1,96,101.76,Bronze,0.0
+16907,Liam Thomas,United Kingdom,2011-04-19,1,1,2.1,Bronze,0.0
+16910,Emma Smith,United Kingdom,2011-10-18,3,5,17.03,Silver,0.05
+16912,Emma Brown,United Kingdom,2011-02-22,1,26,47.0,Bronze,0.0
+16918,Emma Roberts,United Kingdom,2011-07-03,1,6,12.6,Bronze,0.0
+16919,Emma Walker,United Kingdom,2010-12-14,2,3,23.85,Silver,0.05
+16921,Noah Johnson,United Kingdom,2011-10-09,1,2,5.9,Bronze,0.0
+16923,Noah Taylor,United Kingdom,2011-10-30,3,5,27.1,Silver,0.05
+16924,Noah Wilson,United Kingdom,2011-11-18,1,2,8.5,Bronze,0.0
+16930,Olivia Smith,United Kingdom,2011-11-13,1,6,2.34,Bronze,0.0
+16931,Olivia Johnson,United Kingdom,2011-10-31,5,36,56.87,Gold,0.1
+16938,Olivia Roberts,United Kingdom,2011-06-12,1,15,17.55,Bronze,0.0
+16940,Oliver Smith,United Kingdom,2011-10-18,3,24,27.54,Silver,0.05
+16942,Oliver Brown,United Kingdom,2011-11-06,2,3,5.81,Silver,0.05
+16945,Oliver Davies,United Kingdom,2011-11-08,1,3,17.85,Bronze,0.0
+16960,Lucas Smith,United Kingdom,2011-11-01,1,3,6.3,Bronze,0.0
+16971,Mia Johnson,United Kingdom,2011-11-01,1,1,6.25,Bronze,0.0
+16980,Ethan Smith,United Kingdom,2011-02-21,1,9,14.25,Bronze,0.0
+16983,Ethan Taylor,United Kingdom,2011-11-13,3,60,68.4,Silver,0.05
+16984,Ethan Wilson,United Kingdom,2011-08-01,2,16,20.78,Silver,0.05
+16985,Ethan Davies,United Kingdom,2010-12-16,1,12,25.2,Bronze,0.0
+16987,Ethan Thomas,United Kingdom,2011-06-13,1,2,39.9,Bronze,0.0
+16989,Ethan Walker,United Kingdom,2011-07-12,1,30,49.5,Bronze,0.0
+16999,Amelia Walker,United Kingdom,2011-09-26,1,4,15.0,Bronze,0.0
+17001,Liam Johnson,United Kingdom,2011-03-04,2,36,49.4,Silver,0.05
+17015,Emma Davies,United Kingdom,2011-06-07,1,1,1.25,Bronze,0.0
+17017,Emma Thomas,United Kingdom,2010-12-07,3,94,115.02,Silver,0.05
+17019,Emma Walker,United Kingdom,2011-01-13,1,25,10.5,Bronze,0.0
+17037,Olivia Thomas,United Kingdom,2011-09-13,1,6,29.7,Bronze,0.0
+17038,Olivia Roberts,United Kingdom,2011-11-09,1,1,2.1,Bronze,0.0
+17049,Oliver Walker,United Kingdom,2011-05-09,1,12,25.2,Bronze,0.0
+17050,Sophia Smith,United Kingdom,2011-02-20,1,4,6.6,Bronze,0.0
+17052,Sophia Brown,United Kingdom,2011-11-11,1,6,7.5,Bronze,0.0
+17058,Sophia Roberts,United Kingdom,2011-04-14,1,12,19.8,Bronze,0.0
+17059,Sophia Walker,United Kingdom,2011-08-21,1,2,0.78,Bronze,0.0
+17062,Lucas Brown,United Kingdom,2011-01-30,1,5,6.25,Bronze,0.0
+17068,Lucas Roberts,United Kingdom,2010-12-06,5,47,78.8,Gold,0.1
+17069,Lucas Walker,United Kingdom,2011-11-11,3,22,50.5,Silver,0.05
+17073,Mia Taylor,United Kingdom,2011-11-22,1,12,15.0,Bronze,0.0
+17075,Mia Davies,United Kingdom,2011-03-31,1,8,5.2,Bronze,0.0
+17078,Mia Roberts,United Kingdom,2011-11-03,1,72,15.12,Bronze,0.0
+17081,Ethan Johnson,United Kingdom,2011-11-14,1,1,2.55,Bronze,0.0
+17082,Ethan Brown,United Kingdom,2011-11-06,1,6,17.7,Bronze,0.0
+17083,Ethan Taylor,United Kingdom,2011-02-17,1,24,30.0,Bronze,0.0
+17085,Ethan Davies,United Kingdom,2010-12-12,1,1,4.25,Bronze,0.0
+17086,Ethan Evans,United Kingdom,2011-11-03,2,13,34.8,Silver,0.05
+17088,Ethan Roberts,United Kingdom,2011-03-31,1,12,19.8,Bronze,0.0
+17090,Amelia Smith,United Kingdom,2011-09-12,1,18,66.9,Bronze,0.0
+17097,Amelia Thomas,Spain,2011-12-07,1,1,2.08,Bronze,0.0
+17107,Liam Thomas,United Kingdom,2011-07-07,2,21,35.08,Silver,0.05
+17115,Emma Davies,United Kingdom,2011-04-20,2,12,36.4,Silver,0.05
+17139,Olivia Walker,United Kingdom,2011-08-09,1,18,27.6,Bronze,0.0
+17144,Oliver Wilson,United Kingdom,2011-09-16,1,6,22.5,Bronze,0.0
+17146,Oliver Evans,United Kingdom,2011-03-21,1,6,15.3,Bronze,0.0
+17159,Sophia Walker,United Kingdom,2011-09-25,1,5,14.75,Bronze,0.0
+17160,Lucas Smith,United Kingdom,2011-11-08,2,22,36.3,Silver,0.05
+17162,Lucas Brown,United Kingdom,2011-11-11,1,2,16.5,Bronze,0.0
+17169,Lucas Walker,United Kingdom,2011-10-13,1,4,15.8,Bronze,0.0
+17173,Mia Taylor,United Kingdom,2011-11-25,2,24,86.4,Silver,0.05
+17188,Ethan Roberts,United Kingdom,2011-11-28,1,12,25.2,Bronze,0.0
+17189,Ethan Walker,United Kingdom,2010-12-15,1,4,5.0,Bronze,0.0
+17191,Amelia Johnson,United Kingdom,2010-12-06,3,26,35.9,Silver,0.05
+17197,Amelia Thomas,United Kingdom,2011-11-10,1,3,14.85,Bronze,0.0
+17198,Amelia Roberts,United Kingdom,2010-12-09,1,12,5.04,Bronze,0.0
+17204,Liam Wilson,United Kingdom,2011-03-21,1,12,35.4,Bronze,0.0
+17211,Emma Johnson,United Kingdom,2011-11-13,4,28,62.04,Gold,0.1
+17214,Emma Wilson,United Kingdom,2010-12-15,1,1,9.95,Bronze,0.0
+17218,Emma Roberts,United Kingdom,2011-11-13,2,3,5.09,Silver,0.05
+17220,Noah Smith,United Kingdom,2011-01-31,3,25,26.55,Silver,0.05
+17227,Noah Thomas,United Kingdom,2011-09-30,1,23,12.65,Bronze,0.0
+17228,Noah Roberts,United Kingdom,2011-09-13,1,2,8.3,Bronze,0.0
+17231,Olivia Johnson,United Kingdom,2011-10-06,3,8,15.56,Silver,0.05
+17232,Olivia Brown,United Kingdom,2011-11-25,1,6,12.58,Bronze,0.0
+17238,Olivia Roberts,United Kingdom,2011-01-21,4,13,24.87,Gold,0.1
+17243,Oliver Taylor,United Kingdom,2011-11-01,4,17,122.15,Gold,0.1
+17248,Oliver Roberts,United Kingdom,2011-08-11,1,3,2.66,Bronze,0.0
+17255,Sophia Davies,United Kingdom,2011-10-30,1,2,5.9,Bronze,0.0
+17267,Lucas Thomas,United Kingdom,2011-08-04,1,6,7.5,Bronze,0.0
+17277,Mia Thomas,United Kingdom,2011-01-21,1,4,11.8,Bronze,0.0
+17284,Ethan Wilson,United Kingdom,2011-01-07,2,8,12.0,Silver,0.05
+17288,Ethan Roberts,United Kingdom,2011-11-27,1,1,10.4,Bronze,0.0
+17290,Amelia Smith,United Kingdom,2011-11-23,1,2,7.5,Bronze,0.0
+17293,Amelia Taylor,United Kingdom,2011-11-09,1,6,12.48,Bronze,0.0
+17301,Liam Johnson,United Kingdom,2011-11-18,1,3,1.89,Bronze,0.0
+17311,Emma Johnson,United Kingdom,2011-09-22,1,20,8.4,Bronze,0.0
+17314,Emma Wilson,United Kingdom,2011-01-31,1,2,15.9,Bronze,0.0
+17315,Emma Davies,United Kingdom,2011-01-04,4,36,50.8,Gold,0.1
+17323,Noah Taylor,United Kingdom,2011-10-09,2,18,25.38,Silver,0.05
+17324,Noah Wilson,United Kingdom,2010-12-08,1,4,3.4,Bronze,0.0
+17334,Olivia Wilson,United Kingdom,2011-02-10,1,25,10.5,Bronze,0.0
+17337,Olivia Thomas,United Kingdom,2011-02-02,2,8,32.85,Silver,0.05
+17338,Olivia Roberts,United Kingdom,2011-11-22,7,23,32.92,Platinum,0.15
+17340,Oliver Smith,United Kingdom,2010-12-08,2,35,63.15,Silver,0.05
+17341,Oliver Johnson,United Kingdom,2010-12-08,1,2,3.24,Bronze,0.0
+17344,Oliver Wilson,United Kingdom,2011-10-24,1,1,0.85,Bronze,0.0
+17346,Oliver Evans,United Kingdom,2011-11-28,2,3,4.55,Silver,0.05
+17354,Sophia Wilson,United Kingdom,2011-10-20,1,60,99.0,Bronze,0.0
+17357,Sophia Thomas,United Kingdom,2011-11-15,1,18,22.5,Bronze,0.0
+17358,Sophia Roberts,United Kingdom,2010-12-19,1,1,3.45,Bronze,0.0
+17360,Lucas Smith,United Kingdom,2011-11-22,1,1,3.75,Bronze,0.0
+17361,Lucas Johnson,United Kingdom,2011-10-21,1,1,3.75,Bronze,0.0
+17364,Lucas Wilson,United Kingdom,2011-05-06,1,24,30.0,Bronze,0.0
+17365,Lucas Davies,United Kingdom,2011-10-20,3,21,24.99,Silver,0.05
+17370,Mia Smith,United Kingdom,2011-06-23,2,24,24.96,Silver,0.05
+17372,Mia Brown,United Kingdom,2011-10-10,1,6,9.2,Bronze,0.0
+17377,Mia Thomas,United Kingdom,2010-12-01,3,9,30.55,Silver,0.05
+17381,Ethan Johnson,United Kingdom,2011-10-04,3,330,1541.64,Silver,0.05
+17383,Ethan Taylor,United Kingdom,2011-12-05,1,2,6.3,Bronze,0.0
+17386,Ethan Evans,United Kingdom,2011-12-02,2,120,176.16,Silver,0.05
+17389,Ethan Walker,United Kingdom,2011-12-09,1,18,89.1,Bronze,0.0
+17392,Amelia Brown,United Kingdom,2010-12-16,1,1,9.95,Bronze,0.0
+17404,Liam Wilson,Sweden,2011-10-17,3,321,414.64,Silver,0.05
+17412,Emma Brown,United Kingdom,2011-10-11,4,42,73.36,Gold,0.1
+17416,Emma Evans,United Kingdom,2011-03-03,1,8,30.0,Bronze,0.0
+17422,Noah Brown,United Kingdom,2011-11-23,1,20,15.8,Bronze,0.0
+17425,Noah Davies,United Kingdom,2011-10-10,1,3,14.85,Bronze,0.0
+17426,Noah Evans,United Kingdom,2011-09-09,1,24,20.04,Bronze,0.0
+17429,Noah Walker,United Kingdom,2011-05-05,1,24,2.88,Bronze,0.0
+17434,Olivia Wilson,United Kingdom,2011-10-20,2,10,23.64,Silver,0.05
+17436,Olivia Evans,United Kingdom,2011-12-08,1,6,15.3,Bronze,0.0
+17438,Olivia Roberts,United Kingdom,2011-03-31,1,4,23.8,Bronze,0.0
+17442,Oliver Brown,United Kingdom,2011-02-22,1,12,19.8,Bronze,0.0
+17444,Oliver Wilson,Canada,2011-07-11,1,12,25.08,Bronze,0.0
+17446,Oliver Evans,United Kingdom,2011-02-02,1,24,13.2,Bronze,0.0
+17449,Oliver Walker,United Kingdom,2011-10-25,4,8,52.75,Gold,0.1
+17450,Sophia Smith,United Kingdom,2011-11-28,2,780,2592.0,Silver,0.05
+17451,Sophia Johnson,United Kingdom,2011-10-14,2,24,40.2,Silver,0.05
+17459,Sophia Walker,United Kingdom,2011-10-10,1,2,3.3,Bronze,0.0
+17463,Lucas Taylor,United Kingdom,2011-01-30,2,5,16.55,Silver,0.05
+17469,Lucas Walker,United Kingdom,2011-05-19,2,20,37.3,Silver,0.05
+17472,Mia Brown,United Kingdom,2011-06-01,1,3,8.85,Bronze,0.0
+17491,Amelia Johnson,United Kingdom,2011-03-24,2,16,63.6,Silver,0.05
+17501,Liam Johnson,United Kingdom,2011-05-03,1,24,13.2,Bronze,0.0
+17504,Liam Wilson,United Kingdom,2011-01-21,2,24,24.84,Silver,0.05
+17506,Liam Evans,United Kingdom,2011-09-25,1,4,25.0,Bronze,0.0
+17509,Liam Walker,United Kingdom,2011-10-10,1,12,15.0,Bronze,0.0
+17511,Emma Johnson,United Kingdom,2011-11-09,7,840,909.94,Platinum,0.15
+17512,Emma Brown,United Kingdom,2011-02-11,1,18,43.5,Bronze,0.0
+17519,Emma Walker,United Kingdom,2011-03-23,2,15,33.75,Silver,0.05
+17521,Noah Johnson,United Kingdom,2011-10-05,1,12,17.4,Bronze,0.0
+17527,Noah Thomas,United Kingdom,2011-05-05,2,10,79.5,Silver,0.05
+17528,Noah Roberts,United Kingdom,2011-12-08,2,31,43.93,Silver,0.05
+17530,Olivia Smith,United Kingdom,2011-10-27,5,16,25.11,Gold,0.1
+17537,Olivia Thomas,United Kingdom,2011-02-09,1,1,9.95,Bronze,0.0
+17545,Oliver Davies,United Kingdom,2011-10-27,1,1,1.25,Bronze,0.0
+17550,Sophia Smith,United Kingdom,2011-04-10,1,1,1.45,Bronze,0.0
+17561,Lucas Johnson,United Kingdom,2011-11-20,1,1,6.25,Bronze,0.0
+17566,Lucas Evans,United Kingdom,2011-11-14,2,32,22.04,Silver,0.05
+17567,Lucas Thomas,United Kingdom,2011-10-13,1,24,6.96,Bronze,0.0
+17569,Lucas Walker,United Kingdom,2011-01-11,1,11,14.95,Bronze,0.0
+17571,Mia Johnson,United Kingdom,2011-10-20,1,1,1.65,Bronze,0.0
+17573,Mia Taylor,United Kingdom,2011-11-10,1,24,9.36,Bronze,0.0
+17576,Mia Evans,United Kingdom,2011-09-15,1,12,15.0,Bronze,0.0
+17579,Mia Walker,United Kingdom,2011-12-05,1,1,1.65,Bronze,0.0
+17581,Ethan Johnson,United Kingdom,2011-12-09,3,37,39.58,Silver,0.05
+17585,Ethan Davies,United Kingdom,2011-03-21,2,9,7.1,Silver,0.05
+17588,Ethan Roberts,United Kingdom,2011-04-21,1,2,15.9,Bronze,0.0
+17589,Ethan Walker,United Kingdom,2011-10-10,1,3,5.85,Bronze,0.0
+17590,Amelia Smith,United Kingdom,2011-11-22,1,10,53.7,Bronze,0.0
+17591,Amelia Johnson,United Kingdom,2010-12-07,3,37,71.1,Silver,0.05
+17593,Amelia Taylor,United Kingdom,2011-12-06,1,10,16.5,Bronze,0.0
+17595,Amelia Davies,United Kingdom,2011-11-27,1,1,1.65,Bronze,0.0
+17596,Amelia Evans,United Kingdom,2011-10-25,3,86,56.84,Silver,0.05
+17602,Liam Brown,United Kingdom,2011-10-27,3,17,22.35,Silver,0.05
+17604,Liam Wilson,United Kingdom,2011-01-31,1,1,2.55,Bronze,0.0
+17609,Liam Walker,United Kingdom,2011-01-16,3,22,15.34,Silver,0.05
+17611,Emma Johnson,United Kingdom,2011-01-19,4,18,29.73,Gold,0.1
+17612,Emma Brown,United Kingdom,2011-05-09,1,12,5.04,Bronze,0.0
+17613,Emma Taylor,United Kingdom,2011-02-07,2,28,59.2,Silver,0.05
+17614,Emma Wilson,United Kingdom,2011-10-13,1,2,0.84,Bronze,0.0
+17615,Emma Davies,United Kingdom,2011-05-20,2,14,39.3,Silver,0.05
+17620,Noah Smith,United Kingdom,2011-10-11,1,24,20.4,Bronze,0.0
+17625,Noah Davies,United Kingdom,2011-03-27,1,11,10.8,Bronze,0.0
+17629,Noah Walker,United Kingdom,2011-10-04,2,39,65.25,Silver,0.05
+17630,Olivia Smith,United Kingdom,2011-04-21,1,12,15.0,Bronze,0.0
+17634,Olivia Wilson,United Kingdom,2011-01-06,2,3,8.75,Silver,0.05
+17637,Olivia Thomas,United Kingdom,2011-11-08,1,12,9.96,Bronze,0.0
+17644,Oliver Wilson,United Kingdom,2011-08-11,2,18,36.4,Silver,0.05
+17646,Oliver Evans,United Kingdom,2010-12-09,1,24,30.0,Bronze,0.0
+17648,Oliver Roberts,United Kingdom,2011-04-04,1,16,6.72,Bronze,0.0
+17651,Sophia Johnson,United Kingdom,2011-10-20,3,28,52.3,Silver,0.05
+17663,Lucas Taylor,United Kingdom,2011-02-25,1,12,15.0,Bronze,0.0
+17667,Lucas Thomas,United Kingdom,2011-02-14,1,3,14.85,Bronze,0.0
+17669,Lucas Walker,United Kingdom,2011-04-04,2,56,121.7,Silver,0.05
+17673,Mia Taylor,United Kingdom,2011-06-30,1,2,9.9,Bronze,0.0
+17675,Mia Davies,United Kingdom,2011-10-31,4,42,113.2,Gold,0.1
+17679,Mia Walker,United Kingdom,2011-10-18,1,24,59.76,Bronze,0.0
+17682,Ethan Brown,United Kingdom,2011-08-16,1,2,19.9,Bronze,0.0
+17686,Ethan Evans,United Kingdom,2011-02-10,2,19,89.8,Silver,0.05
+17701,Liam Johnson,United Kingdom,2011-04-01,1,10,16.5,Bronze,0.0
+17703,Liam Taylor,United Kingdom,2011-07-24,1,8,20.4,Bronze,0.0
+17705,Liam Davies,United Kingdom,2011-11-09,1,12,45.0,Bronze,0.0
+17706,Liam Evans,United Kingdom,2011-12-05,5,96,194.4,Gold,0.1
+17715,Emma Davies,United Kingdom,2011-05-23,1,384,326.4,Bronze,0.0
+17716,Emma Evans,United Kingdom,2011-04-04,1,26,47.0,Bronze,0.0
+17719,Emma Walker,United Kingdom,2011-06-13,2,16,61.9,Silver,0.05
+17725,Noah Davies,United Kingdom,2011-11-23,2,24,32.4,Silver,0.05
+17730,Olivia Smith,United Kingdom,2011-06-29,1,6,15.3,Bronze,0.0
+17731,Olivia Johnson,United Kingdom,2011-06-09,2,16,43.2,Silver,0.05
+17733,Olivia Taylor,United Kingdom,2011-03-23,1,12,11.4,Bronze,0.0
+17734,Olivia Wilson,United Kingdom,2011-07-26,1,3,14.85,Bronze,0.0
+17735,Olivia Davies,United Kingdom,2011-11-02,5,52,79.56,Gold,0.1
+17744,Oliver Wilson,United Kingdom,2011-11-14,1,6,17.34,Bronze,0.0
+17750,Sophia Smith,United Kingdom,2011-06-28,2,29,12.03,Silver,0.05
+17754,Sophia Wilson,United Kingdom,2011-11-02,2,14,17.5,Silver,0.05
+17757,Sophia Thomas,United Kingdom,2011-10-17,5,14,59.1,Gold,0.1
+17758,Sophia Roberts,United Kingdom,2011-04-03,2,26,32.5,Silver,0.05
+17759,Sophia Walker,United Kingdom,2011-06-23,1,1,12.5,Bronze,0.0
+17760,Lucas Smith,United Kingdom,2011-11-18,1,6,11.7,Bronze,0.0
+17761,Lucas Johnson,United Kingdom,2011-11-07,1,16,47.2,Bronze,0.0
+17764,Lucas Wilson,United Kingdom,2011-05-12,1,1,3.95,Bronze,0.0
+17765,Lucas Davies,United Kingdom,2011-05-13,1,1,4.15,Bronze,0.0
+17774,Mia Wilson,United Kingdom,2011-07-17,1,3,7.65,Bronze,0.0
+17777,Mia Thomas,United Kingdom,2011-10-31,1,4,4.6,Bronze,0.0
+17786,Ethan Evans,United Kingdom,2011-09-15,1,1,1.65,Bronze,0.0
+17787,Ethan Thomas,United Kingdom,2010-12-03,1,48,40.8,Bronze,0.0
+17790,Amelia Smith,United Kingdom,2011-10-09,1,5,6.25,Bronze,0.0
+17793,Amelia Taylor,United Kingdom,2011-11-14,1,1,7.95,Bronze,0.0
+17796,Amelia Evans,United Kingdom,2011-01-30,3,14,60.5,Silver,0.05
+17797,Amelia Thomas,United Kingdom,2011-06-10,1,2,3.3,Bronze,0.0
+17799,Amelia Walker,United Kingdom,2011-01-21,2,12,27.0,Silver,0.05
+17800,Liam Smith,United Kingdom,2011-10-21,1,2,1.66,Bronze,0.0
+17802,Liam Brown,United Kingdom,2011-06-12,1,3,6.24,Bronze,0.0
+17811,Emma Johnson,United Kingdom,2011-01-10,8,21,64.15,Platinum,0.15
+17812,Emma Brown,United Kingdom,2011-11-27,1,2,21.2,Bronze,0.0
+17813,Emma Taylor,United Kingdom,2011-09-29,1,1,5.95,Bronze,0.0
+17816,Emma Evans,United Kingdom,2011-03-15,1,6,5.1,Bronze,0.0
+17817,Emma Thomas,United Kingdom,2011-12-05,2,7,12.65,Silver,0.05
+17824,Noah Wilson,United Kingdom,2011-10-19,1,24,10.08,Bronze,0.0
+17827,Noah Thomas,United Kingdom,2011-12-04,1,4,1.68,Bronze,0.0
+17832,Olivia Brown,United Kingdom,2011-10-21,1,1,0.42,Bronze,0.0
+17837,Olivia Thomas,United Kingdom,2011-10-05,1,6,15.3,Bronze,0.0
+17841,Oliver Johnson,United Kingdom,2011-01-04,47,182,488.49,Platinum,0.15
+17848,Oliver Roberts,United Kingdom,2011-06-23,1,2,3.3,Bronze,0.0
+17850,Sophia Smith,United Kingdom,2010-12-01,2,12,17.46,Silver,0.05
+17857,Sophia Thomas,United Kingdom,2010-12-16,1,10,5.5,Bronze,0.0
+17858,Sophia Roberts,United Kingdom,2011-08-15,1,2,11.9,Bronze,0.0
+17863,Lucas Taylor,United Kingdom,2011-02-02,2,36,20.28,Silver,0.05
+17864,Lucas Wilson,United Kingdom,2011-03-09,1,36,7.56,Bronze,0.0
+17865,Lucas Davies,United Kingdom,2011-10-26,1,16,175.2,Bronze,0.0
+17870,Mia Smith,United Kingdom,2011-11-25,3,16,10.82,Silver,0.05
+17873,Mia Taylor,United Kingdom,2010-12-01,1,12,10.2,Bronze,0.0
+17884,Ethan Wilson,United Kingdom,2010-12-03,1,1,2.1,Bronze,0.0
+17885,Ethan Davies,United Kingdom,2011-11-27,1,2,1.07,Bronze,0.0
+17894,Amelia Wilson,United Kingdom,2011-02-27,1,2,3.3,Bronze,0.0
+17898,Amelia Roberts,United Kingdom,2011-05-16,1,2,2.5,Bronze,0.0
+17904,Liam Wilson,United Kingdom,2011-11-18,1,1,0.85,Bronze,0.0
+17905,Liam Davies,United Kingdom,2011-07-06,1,20,5.8,Bronze,0.0
+17913,Emma Taylor,United Kingdom,2010-12-19,1,3,7.65,Bronze,0.0
+17914,Emma Wilson,United Kingdom,2011-12-06,1,3,15.15,Bronze,0.0
+17917,Emma Thomas,United Kingdom,2011-10-25,2,5,6.25,Silver,0.05
+17920,Noah Smith,United Kingdom,2010-12-01,5,20,50.65,Gold,0.1
+17931,Olivia Johnson,United Kingdom,2011-03-29,1,6,7.5,Bronze,0.0
+17932,Olivia Brown,United Kingdom,2011-05-12,1,6,17.7,Bronze,0.0
+17936,Olivia Evans,United Kingdom,2011-12-04,1,8,13.2,Bronze,0.0
+17937,Olivia Thomas,United Kingdom,2011-11-08,1,48,60.0,Bronze,0.0
+17949,Oliver Walker,United Kingdom,2010-12-03,1,120,1314.0,Bronze,0.0
+17954,Sophia Wilson,United Kingdom,2011-04-27,2,4,7.46,Silver,0.05
+17960,Lucas Smith,United Kingdom,2011-06-21,1,1,0.42,Bronze,0.0
+17961,Lucas Johnson,United Kingdom,2010-12-21,3,9,17.34,Silver,0.05
+17964,Lucas Wilson,United Kingdom,2011-11-08,1,3,7.06,Bronze,0.0
+17965,Lucas Davies,United Kingdom,2011-06-28,2,42,17.64,Silver,0.05
+17967,Lucas Thomas,United Kingdom,2010-12-03,1,1,1.65,Bronze,0.0
+17968,Lucas Roberts,United Kingdom,2010-12-01,1,1,1.25,Bronze,0.0
+17972,Mia Brown,United Kingdom,2011-04-12,1,2,5.9,Bronze,0.0
+17974,Mia Wilson,United Kingdom,2011-05-04,1,4,15.8,Bronze,0.0
+17975,Mia Davies,United Kingdom,2011-04-26,2,15,27.75,Silver,0.05
+17976,Mia Evans,United Kingdom,2010-12-02,1,5,0.95,Bronze,0.0
+17978,Mia Roberts,United Kingdom,2010-12-09,1,12,35.4,Bronze,0.0
+17979,Mia Walker,United Kingdom,2011-11-04,1,1,2.08,Bronze,0.0
+17994,Amelia Wilson,United Kingdom,2011-06-03,1,20,25.0,Bronze,0.0
+18006,Liam Evans,United Kingdom,2011-11-16,1,5,6.25,Bronze,0.0
+18014,Emma Wilson,United Kingdom,2011-11-11,1,2,2.5,Bronze,0.0
+18015,Emma Davies,United Kingdom,2011-12-05,1,1,0.21,Bronze,0.0
+18016,Emma Evans,United Kingdom,2011-06-06,2,16,22.8,Silver,0.05
+18022,Noah Brown,United Kingdom,2011-11-04,1,14,11.54,Bronze,0.0
+18032,Olivia Brown,United Kingdom,2011-01-09,1,12,19.8,Bronze,0.0
+18036,Olivia Evans,United Kingdom,2011-11-07,2,3,4.15,Silver,0.05
+18041,Oliver Johnson,United Kingdom,2011-08-28,1,1,1.45,Bronze,0.0
+18043,Oliver Taylor,United Kingdom,2011-05-17,1,1,1.25,Bronze,0.0
+18044,Oliver Wilson,United Kingdom,2011-03-29,1,6,17.7,Bronze,0.0
+18055,Sophia Davies,United Kingdom,2011-10-31,3,59,145.65,Silver,0.05
+18065,Lucas Davies,United Kingdom,2011-09-14,1,24,38.4,Bronze,0.0
+18069,Lucas Walker,United Kingdom,2011-04-18,3,42,31.56,Silver,0.05
+18071,Mia Johnson,United Kingdom,2010-12-09,1,24,30.0,Bronze,0.0
+18075,Mia Davies,United Kingdom,2011-11-16,2,14,34.9,Silver,0.05
+18077,Mia Thomas,United Kingdom,2011-08-11,1,6,8.7,Bronze,0.0
+18078,Mia Roberts,United Kingdom,2011-03-25,1,4,19.8,Bronze,0.0
+18079,Mia Walker,United Kingdom,2011-08-05,1,24,13.2,Bronze,0.0
+18082,Ethan Brown,United Kingdom,2011-11-14,1,22,9.24,Bronze,0.0
+18085,Ethan Davies,United Kingdom,2011-01-13,1,12,45.0,Bronze,0.0
+18092,Amelia Brown,United Kingdom,2011-11-01,1,48,69.6,Bronze,0.0
+18096,Amelia Evans,United Kingdom,2011-10-07,1,1,1.65,Bronze,0.0
+18101,Liam Johnson,United Kingdom,2011-11-28,1,4,5.0,Bronze,0.0
+18102,Liam Brown,United Kingdom,2011-10-03,2,132,442.44,Silver,0.05
+18109,Liam Walker,United Kingdom,2011-02-09,2,5,28.75,Silver,0.05
+18114,Emma Wilson,United Kingdom,2011-02-22,1,1,6.75,Bronze,0.0
+18116,Emma Evans,United Kingdom,2010-12-23,2,4,10.15,Silver,0.05
+18118,Emma Roberts,United Kingdom,2011-10-18,10,30,62.24,Platinum,0.15
+18122,Noah Brown,United Kingdom,2011-11-17,2,63,37.67,Silver,0.05
+18145,Oliver Davies,United Kingdom,2011-11-27,2,18,27.3,Silver,0.05
+18151,Sophia Johnson,United Kingdom,2011-02-23,1,2,29.9,Bronze,0.0
+18159,Sophia Walker,United Kingdom,2011-02-11,1,8,34.7,Bronze,0.0
+18167,Lucas Thomas,United Kingdom,2011-11-16,1,24,60.0,Bronze,0.0
+18168,Lucas Roberts,United Kingdom,2011-02-10,1,2,9.9,Bronze,0.0
+18178,Mia Roberts,United Kingdom,2011-08-03,1,10,20.8,Bronze,0.0
+18179,Mia Walker,United Kingdom,2011-01-07,1,12,15.0,Bronze,0.0
+18189,Ethan Walker,United Kingdom,2011-03-17,1,12,7.8,Bronze,0.0
+18196,Amelia Evans,United Kingdom,2011-02-22,2,5,10.05,Silver,0.05
+18198,Amelia Roberts,United Kingdom,2011-12-05,1,12,7.8,Bronze,0.0
+18204,Liam Wilson,United Kingdom,2011-05-31,3,19,37.05,Silver,0.05
+18210,Emma Smith,United Kingdom,2011-12-08,1,2,17.0,Bronze,0.0
+18221,Noah Johnson,United Kingdom,2011-06-08,1,12,9.0,Bronze,0.0
+18223,Noah Taylor,United Kingdom,2011-01-17,2,14,35.7,Silver,0.05
+18226,Noah Evans,United Kingdom,2011-10-26,3,72,61.44,Silver,0.05
+18230,Olivia Smith,United Kingdom,2011-11-10,2,36,40.68,Silver,0.05
+18231,Olivia Johnson,United Kingdom,2011-05-31,1,3,17.85,Bronze,0.0
+18237,Olivia Thomas,United Kingdom,2011-08-12,1,6,9.9,Bronze,0.0
+18239,Olivia Walker,United Kingdom,2011-05-05,1,6,17.7,Bronze,0.0
+18241,Oliver Johnson,United Kingdom,2011-05-06,2,10,32.7,Silver,0.05
+18245,Oliver Davies,United Kingdom,2011-12-02,1,2,25.5,Bronze,0.0
+18246,Oliver Evans,United Kingdom,2011-04-20,1,10,29.5,Bronze,0.0
+18252,Sophia Brown,United Kingdom,2011-10-20,1,15,9.75,Bronze,0.0
+18257,Sophia Thomas,United Kingdom,2011-08-17,1,4,15.0,Bronze,0.0
+18259,Sophia Walker,United Kingdom,2011-11-15,2,16,75.2,Silver,0.05
+18260,Lucas Smith,United Kingdom,2011-01-09,2,24,37.2,Silver,0.05
+18283,Ethan Taylor,United Kingdom,2011-12-06,4,6,11.65,Gold,0.1
